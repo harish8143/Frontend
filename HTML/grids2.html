@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grids2 in css</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+         .content{
+            display: grid;
+            grid-template-areas: "img1 img1 img1 img1"
+                                 "img2 img3 img4 img5"
+                                 "img6 img6 img6 img5"
+                                 "img7 img7 img7 img7";
+            width: 400px; 
+            
+        }
+         .content .i{
+            object-fit: cover;
+            width: 100%; 
+        }
+         .content .i1{
+            grid-area: img1;
+            background-color: aqua;
+            height: 50px;
+        }
+   
+        .content .i2{
+            grid-area: img2;
+            background-color: rgb(230, 101, 10);
+            height: 100px;
+        }
+         .content .i3{
+            grid-area: img3;
+            background-color: rgb(207, 188, 11);
+            height: 100px;
+        }
+         .content .i4{
+            grid-area: img4;
+            background-color: rgb(13, 138, 24);
+            height: 100px;
+        }
+         .content .i5{
+            grid-area: img5;
+            background-color: rgb(6, 22, 116);
+            height: 300px;
+        }
+         .content .i6{
+            grid-area: img6;
+            background-color: rgb(68, 4, 121);
+            height: 200px;
+        }
+         .content .i7{
+            grid-area: img7;
+            background-color: rgb(95, 3, 60);
+            height: 50px;
+         }
+         body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+         }
+         @media (min-width:600px) and (max-width:800px){
+            .content{
+                display: flex;
+                flex-direction: column;
+                height: 100%;
+            }
+            .content .i1{
+                width: 10%;
+                
+            }
+         } 
+        
+    </style>
+</head>
+<body>
+    
+        <div class="content">
+            <div class="i i1">
+
+            </div>
+            <div class="i i2">
+
+            </div>
+            <div class="i i3">
+
+            </div>
+            <div class="i i4">
+
+            </div>
+            <div class="i i5">
+
+            </div>
+            <div class=" i i6">
+
+            </div>
+            <div class="i i7">
+
+            </div>
+        </div>
+   
+    
+</body>
+</html>

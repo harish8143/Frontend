@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grids</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            color: white;
+            display: grid;
+           grid-template-columns: 25% 25% 50%;
+           grid-row: 100% auto 100%;
+           grid-gap: 20px;
+           
+        }
+        .container .navbar{
+            background-color: blue;
+            grid-column: 1/4;
+           
+            
+               
+        }
+        .container .section1{
+            background-color: blueviolet;
+            grid-column: 1/2;
+            grid-row: 2/3;
+            
+
+           
+        }
+        .container .section2{
+            background-color: brown;
+            grid-column: 2/3;
+            grid-row: 2/3;
+           
+            
+            
+        }
+        .container .section3{
+            background-color: rgb(197, 130, 14);
+            grid-column: 3/4;
+            grid-row: 2/3;
+            
+            
+        }
+        .container .section4{
+            background-color: violet;
+            grid-column: 3/4;
+            grid-row: 2/3;
+            width: 600px;
+            height: 70px;
+            position: relative;
+            top: 50px;
+            left: 30px;
+            
+           
+        }
+        .container .section5{
+            background-color: rgb(115, 4, 69);
+            grid-column: 3/4;
+            grid-row: 2/3;
+            width: 600px;
+            height: 70px;
+            position: relative;
+            top: 140px;
+            left: 30px;
+
+            
+           
+        }
+        .container .footer{
+            background-color: tomato;
+            grid-column: 1/4;
+            
+    
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="navbar">
+         <h1>Navbar</h1>
+        </div>
+        <div class="section1">
+          <h1>This is Section1</h1>
+        </div>
+        <div class="section2">
+            <h1>This is Section2</h1>
+        </div>
+        <div class="section3">
+            <h1>This is Section3</h1>
+        </div>
+        <div class="section4">
+            <h1>This is Section4</h1>
+        </div>
+        <div class="section5">
+            <h1>This is section5</h1>
+        </div>
+        <div class="footer">
+            <h1>This is Footer</h1>
+        </div>
+    </div>
+    
+</body>
+</html>

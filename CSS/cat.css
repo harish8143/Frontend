@@ -1,0 +1,40 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.main{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+
+}
+.main .container{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+.main .container2{
+    background-color: aquamarine;
+    padding: 20px 10px;
+    text-align: center;
+    margin-left: 20px;
+}
+.main .container2 button{
+    padding: 10px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.main .container2 .off-btn{
+    background-color:red;
+    color: white;
+}
+.main .container2 .on-btn{
+    background-color: rgb(134, 139, 134);
+    color: white;
+}

@@ -1,0 +1,24 @@
+h1{
+    color: blue;
+    text-align: center;
+    font-size: 70px;
+}
+form{
+    text-align: center;
+    border: 2px solid;
+    width: fit-content;
+    
+    
+   
+}
+button{
+    color: white;
+    background-color: green;
+}
+.First{
+    font-size: 30px;
+}
+.second{
+    color: rgb(30, 30, 238);
+}
+

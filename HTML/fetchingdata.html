@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questions</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Questions</h1>
+    <div id="card-container"></div>
+
+    <script>
+        // Function to fetch questions from the backend
+        function fetchQuestions() {
+            fetch('http://localhost:8080/Questions/allQuestions')
+                .then(response => {
+                    if (!response.ok) {
+                        throw new Error('Network response was not ok');
+                    }
+                    return response.json();
+                })
+                .then(data => {
+                    displayQuestions(data);
+                })
+                .catch(error => {
+                    console.error('There has been a problem with your fetch operation:', error);
+                });
+        }
+
+        // Function to display questions in cards
+        function displayQuestions(questions) {
+            const cardContainer = document.getElementById('card-container');
+            questions.forEach(question => {
+                const card = document.createElement('div');
+                card.className = 'card';
+                card.innerHTML = `
+                    <h2>Question ${question.id}</h2>
+                    <p>${question.questionTitle}</p>
+                `;
+                cardContainer.appendChild(card);
+            });
+        }
+
+        // Fetch questions when the page loads
+        window.onload = fetchQuestions;
+    </script>
+</body>
+</html>

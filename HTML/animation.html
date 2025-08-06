@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            margin: 0%;
+            padding: 0%;
+            background-color: black;
+            height: 100vh;
+            width: 100wh;
+        }
+        .main .img1{
+            width: 150px;
+            height: 100px;
+            background-color: blueviolet;
+            animation-name: teks;
+            animation-duration: 10s;
+            animation-delay: 5s;
+            animation-iteration-count: infinite;
+           
+        }
+        .main .img2{
+            height: 100px;
+            width: 100px;
+            background-color: wheat;
+            animation-name: academy;
+            animation-duration: 10s;
+            animation-delay: 5s;
+            animation-iteration-count: infinite;
+            
+           
+        }
+        @keyframes teks{
+           0%{
+            background-color: yellow;
+           }
+           25%{
+            background-color: chartreuse;
+            border: 2px solid red;
+            transform: translate(500px)scale(1.5);
+           }
+           50%{
+            background-color: thistle;
+            border-radius: 50%;
+            transform: translate(1000px,500px)rotate(90deg);
+           }
+           75%{
+            background-color: rgb(185, 20, 20);
+            border: 1px solid red;
+            padding: 5px;
+            transform: translate(1000px)scale(0.5);
+           }
+
+        }
+        @keyframes academy{
+            0%{
+                background-color: blueviolet;
+            }
+            25%{
+                background-color: tomato;
+                border-radius: 10px;
+                transform: translate(1300px)scale(1.5);
+            }
+            50%{
+                background-color: blue;
+                border-radius: 10px;
+                transform: translate(1100px,500px)scale(0.5);
+            }
+            75%{
+                background-color: brown;
+                border-radius: 5px;
+                transform: translate(0,500px)rotate(80deg);
+            }
+            100%{
+                background-color: violet;
+
+                transform: translate(0,0)skew(30deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="img1">
+
+        </div>
+        <div class="img2">
+
+        </div>
+    </div>
+    
+</body>
+</html>

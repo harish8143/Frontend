@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .main{
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .main p{
+            position: absolute;
+            color: white;
+            animation: teks1 1s infinite;
+        }
+        .main .load{
+            width: 150px;
+            height: 150px;
+           
+            border-radius: 50%;
+            box-shadow: 0px 0px 1px white;
+            animation: teks 1s infinite linear;
+        }
+        @keyframes teks1{
+            50%{
+                color: transparent;
+            }
+        }
+        @keyframes teks{
+            0%{
+                transform: translate(0deg);
+                box-shadow: 2px 1px 3px red;
+            }
+            25%{
+                transform: translate(90deg);
+                box-shadow: 1px 3px 3px yellowgreen;
+            }
+            50%{
+                transform: translate(180deg);
+                box-shadow: 2px 1px 3px black ; 
+            }
+            75%{
+                transform: translate(270deg);
+                box-shadow: 3px 1px 2px rgb(128, 36, 36);
+            }
+            100%{
+                transform: translate(360deg);
+                box-shadow: 1px 3px 2px green;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="load">
+
+        </div>
+        <p>Loading....</p>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Selectors in CSS</title>
+        <style>
+            .select{
+                background-color: cadetblue;
+                border: 2px solid burlywood;
+                width: 50%;
+                margin-left: 25%;
+                text-align: center;
+                color: blueviolet;
+                border-radius: 20px;
+            }
+            .content{
+                display: flex;
+            }
+            .c1{
+                color: blueviolet;
+            }
+            #class1{
+                color: brown;
+            }
+            #s1{
+                color: cadetblue;
+                
+            }
+            .s1{
+                border: 2px solid;
+                width: 20%; 
+                background-color: rgb(145, 101, 38);
+                margin-right: 20px;
+            }
+            .s2{
+                width: 20%;
+                border: 2px solid blueviolet;
+                background-color: chocolate;
+                margin-left: 80px;
+            }
+            .main .sub-div .sub-div-mini .sub-div-mini-card1 p {
+                color: brown;
+                
+            }
+            .sub-div .sub-div-mini .sub-div-mini-card2 img{
+                border-radius: 20px;
+                margin-left: 80px;
+            }
+            .s3{
+                border: 2px solid;
+                width: 20%;
+                background-color: rgb(183, 201, 48) ;
+                margin-left: 80px;
+            }
+            .img{
+                margin-left: 40px;
+                margin-top: 40px;
+                background-color: blueviolet;
+                text-align: center;
+               margin-right: 20px;
+               border-radius: 10px;   
+            }
+            .s4{
+                width: 20%;
+                border: 2px solid rgb(16, 18, 161);
+                margin-left: 80px;
+                background-color: green;
+            }
+            *s4{ 
+                background-color: rgb(27, 151, 64);
+            }
+            .img1{
+                margin-left: 20px;
+                margin-top: 40px;
+                background-color: grey;
+                text-align: center;
+                margin-right: 20px;
+                border-radius: 20px;
+            }
+            .but{
+                margin-left: 100px;
+                margin-top: 100px;
+                background-color: blueviolet;
+                width: 100px;
+                text-align: center;
+            }
+            .s4 h1{
+                color: brown;
+            }
+            .text{
+                display: flex;
+            }
+            s5{
+                display: flex;
+            }
+          .s5 p::first-letter{
+            color: red;
+            font-size: 50px;
+          }
+          .s5 p{
+            background-color: aqua;
+            width: 20%;
+          }
+          span{
+            color: red;
+            font-size: 40px;
+          }
+         .sp1 p{
+            background-color: blueviolet;
+          }
+          .sp2{
+            color: blue;
+            font-size: 40px;
+          }
+           .u{
+            text-decoration: underline;
+            color: blueviolet;
+            font-size: 30px;
+          }
+          .bf p{
+            background-color: chartreuse;
+
+          }
+           .s5 .bf  p::before{
+            font-size: 20px;
+            content: "Hello Students";
+          }
+          .s5 .af p::after{
+            content: "Hello Students";
+          }
+          .text{
+            display: flex;
+            border: 2px solid;
+            justify-content: space-between;
+          }
+          .s6{
+            border: 2px solid red;
+            text-align: center;
+          }
+          .s6 h1 {
+            text-align: center;
+            
+          }
+          .s6 h1:hover{
+            background-color: rgb(127, 20, 160);
+            color: wheat;
+          }
+          .s6 a:hover{
+            background-color: tomato;
+            color: thistle;
+          }
+          .s6 input:focus{
+            background-color: springgreen;
+            color: violet;
+            border: 2px solid red;
+            border-radius: 2px;
+          }
+          .s6 p:hover{
+            background-color: tan;
+            color: springgreen;
+          }
+          .s6 button:hover{
+            background-color: slategray;
+            color: rgb(34, 7, 69);
+            transition: 1s;
+          }
+          .s7{
+            border: 2px solid green;
+            text-align: center;
+          }
+          .s7 h1{
+            background-color: violet;
+            color: slateblue;
+          }
+          .s7 input[type=text]{
+            background-color: sienna;
+            color: rgb(183, 201, 48);
+            border: 1px yellow;
+            border-radius: 2px ;
+          }
+          .s7 input[type=Email]{
+            background-color: rgb(116, 9, 68);
+            color: rgba(11, 175, 52, 0.805);
+            border: 1px rgba(88, 11, 99, 0.428);
+            border-radius: 2px ;
+          }
+        </style>
+    </head>
+    <body>
+        <div class="select">
+        <h1>TYPES OF SELECTORS</h1>
+    </div>
+        <div class="content">
+        <section class="s1">
+        <ol>
+            <h1 id="s1">These are simple Selectors</h1>
+            <li>Tag Selectors</li>
+            <li>Class selectors</li>
+            <li>Id Selectors</li>
+        </ol>
+        <h1 class="c1" id="class1" >Hello</h1>
+        <h1 class="c1">welcome</h1>
+        <h1 class="c1" >Teks</h1>
+        <h1 class="c1">Academy</h1>
+        <h2>Java</h2>
+        <h2>python</h2>
+        <h2>.net</h2>
+        <h1 class="c1">Have a good day</h1>
+        <h2>php</h2>
+        <h1>Frontend</h1>
+        <h1>Backend</h1>
+        <h1>database</h1>
+    </section>
+    <section class="s2">
+        <ul>
+            <h1>These are child class  Selectors</h1>
+            <li>child class selectors</li>
+        </ul>
+        <div class="main">
+            <div class="sub-div">
+                <div class="sub-div-mini">
+                    <div class="sub-div-mini-card1">
+                        <img src="./Images/Asshupic.jpeg" alt="" width="200px" style="margin-left: 40px;">
+                        <h1>Card Title</h1>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, temporibus.</p>
+                        <button>submit</button>
+                    </div>
+                </div>
+            </div>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Animi error dolorum ab corporis repellat vero dignissimos perspiciatis repudiandae quaerat iure?</p>
+        </div>
+        <div class="sub-div">
+            <div class="sub-div-mini">
+                <div class="sub-div-mini-card2">
+                    <img src="./Images/Asshupic.jpeg" alt="" width="200px">
+                    <h1>Card Title</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi, temporibus.</p>
+                    <button>submit</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="s3">
+        <h1 style="color: blueviolet;">These are Grouping Selectors </h1>
+        <div class="img">
+        <img src="https://images.unsplash.com/photo-1682685797742-42c9987a2c34?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHwxfHx8ZW58MHx8fHx8&auto=format&fit=crop&w=900&q=60" alt="" width="200px" >
+    </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Possimus omnis tempore et itaque! Eum tempore consequatur aperiam odio cum dignissimos.</p>
+        <h2>Selecting multiple elements</h2>
+        <h3>called as grouping selectors</h3>
+    </section>
+    <section class="s4">
+        <h1>These are Universal Selectors</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt quae facere quam non quibusdam doloremque ipsam ex fugiat accusamus? Suscipit reprehenderit quas officiis cum, iure maiores quidem vel libero animi vero veniam reiciendis doloribus nulla expedita, atque voluptate recusandae esse quos sequi natus aliquam hic? Quia voluptate alias perferendis aspernatur ex, id iusto harum vitae itaque nemo praesentium unde, reiciendis enim similique odio consequuntur voluptatibus architecto quisquam repellendus. Ipsum dolorem vero, provident possimus eos quod id modi quo, commodi ut vel neque maxime delectus unde dolorum alias debitis esse velit officia tenetur, vitae illo nam accusantium doloremque. Rem, dolorum sequi.</p>
+        <h2>It is used by a keyword [*]</h2>
+        <div class="img1">
+        <img src="https://images.unsplash.com/photo-1692283747616-b2209a722203?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxMHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" width="200px">
+    </div>
+    <div class="but">
+    <button style="color: brown;">Click Here</button>
+</div>
+    </section>
+</div>
+<div class="text">
+<section class="s5" >
+    <h1 style="color: blueviolet;text-align: center;">These are pseudo Element Selectors</h1>
+    <h2 style="color: burlywood;">This is about making the first letter large</h2>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Impedit culpa voluptates sint vitae placeat vero amet doloribus voluptas nisi vel, quibusdam eos explicabo ratione saepe rerum dignissimos magni ea inventore distinctio cum sapiente laboriosam iure quia obcaecati. Esse nihil odit facere consequatur tenetur eum eveniet iure eius nemo. Illo eius nostrum soluta quisquam molestias dicta delectus accusantium. Exercitationem eligendi iste id, fugiat quo placeat explicabo tenetur qui autem possimus odit, obcaecati consequuntur quod saepe recusandae quasi nostrum similique error. Quam molestias quo dolores itaque nemo praesentium ad, quidem dolorem dolor beatae a reiciendis sed corrupti at sapiente excepturi eaque recusandae!</p>
+
+    <div class="sp1"  >
+    <h1 style="background-color: yellow;">This is about making 1st Sentence and 2nd Sentence large and color change</h1>
+    <p ><span>Teks</span><span class="sp2">Academy</span>, dolor sit amet consectetur adipisicing elit.<span class="u">JAVA</span> Veniam voluptatibus, iste facere eum quo iure adipisci nobis similique? Modi, esse magnam? Voluptate rerum, velit qui natus facere incidunt tempore quos! Nesciunt itaque quis totam doloremque cupiditate numquam accusantium perferendis distinctio placeat, repellendus minima non quaerat voluptate officiis dolores maiores laudantium.</p>
+</div>
+<div class="bf"   >
+    <h1 style="background-color: darkkhaki;">This is about creating a content before span</h1>
+    <p> <span>Welcome</span>consectetur adipisicing elit. Laboriosam quo quidem perspiciatis explicabo aspernatur ab quia odit voluptate? Alias expedita autem nihil temporibus quasi laboriosam illo, praesentium, natus doloremque similique harum distinctio quod. Suscipit cum consequuntur et recusandae, reprehenderit rem tempore odio, dolor nihil libero deleniti facere dignissimos, perferendis accusamus.</p>
+</div>
+<div class="af"  >
+    <h1 style="color: cornflowerblue;">This is about creating a content after the span</h1>
+    <p>Lorem <span>Welcome</span>ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus facilis doloribus, eaque explicabo, ut perferendis error cum, doloremque illo eveniet est? Ratione totam sequi hic. Veritatis mollitia quas nihil harum impedit consequatur eaque saepe. Hic aperiam harum voluptas tempore, provident, officia nemo eius odio vero, cupiditate quasi laboriosam ad omnis.</p>
+</div>
+</section>
+</div>
+<section class="s6">
+    <h1><u>These Are Pseudo Class Selectors</u></h1>
+    <a href="https://web.whatsapp.com/">Open WhatsApp</a><br><br>
+    <input type="text" placeholder="Enter your Name" title="Enter your name"><br><br>
+    <img src="../Images/Asshupic.jpeg" alt="" width="100px" title="My son-in-law" style="text-align: center;"><br><br>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo ipsa minus aliquam laudantium tempora libero ipsum, atque eveniet totam exercitationem!</p>
+    <button>View More</button>
+</section>
+<section class="s7">
+    <h1>These Are Attribute Selectors</h1>
+    <input type="text" placeholder="Enter Your Name"><br><br>
+    <input type="Email" placeholder="Enter your Email"><br><br>
+    <input type="checkbox"  <p>If you are agree with these terms and conditions </p>
+     <button style="font-size: 50px; background-color: royalblue;color: sandybrown;">submit</button>
+</section>
+    </body>
+</html>
+
+
+
+
+
+
+
+
+

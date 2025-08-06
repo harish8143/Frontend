@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grids In CSS</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            
+        }
+        .parent{
+            display: grid;
+            grid-template-areas: "img1 img2 img2"
+                                 "img3 img2 img2 "
+                                 "img4 img5 img6"  ;
+            width: 70%;
+          
+                                 
+            }
+           
+            .parent .i{
+                object-fit: cover;
+                width: 100%;
+                padding: 5px;
+
+            }
+            .parent .i1{
+                grid-area:img1 ;
+            }
+            .parent .i2{
+                grid-area:img2 ;
+            }
+            .parent .i3{
+                grid-area:img3 ;
+            }
+            .parent .i4{
+                grid-area:img4 ;
+            }
+            .parent .i5{
+                grid-area:img5 ;
+            }
+            .parent .i6{
+                grid-area:img6 ;
+            }
+            .parent-parent{
+                height: 100vh;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            @media (min-width:600px) and (max-width:800px){
+                .parent{
+                 
+                    display: flex;
+                    flex-direction: column;
+                   width: 70%;
+                   height: 100%;
+                
+                }
+                .parent .i{
+                  width: 100%;
+                }
+                
+            }
+
+    </style>
+</head>
+<body>
+    <div class="parent-parent">
+        <div class="parent">
+            <img src="https://images.unsplash.com/photo-1694683167694-ef444f2fff9d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxMHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="" class="i i1">
+            <img src="https://images.unsplash.com/photo-1694619361594-92128061b0a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw5fHx8ZW58MHx8fHx8&auto=format&fit=crop&w=600&q=60" alt="" class="i i2">
+            <img src="https://images.unsplash.com/photo-1694675856558-bc858408e60c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxM3x8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="" class="i i3">
+            <img src="https://images.unsplash.com/photo-1694607995695-1af169bd5a90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxN3x8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="" class="i i4">
+            <img src="https://images.unsplash.com/photo-1694587967979-3ee29d91291a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHw4fHx8ZW58MHx8fHx8&auto=format&fit=crop&w=600&q=60" alt="" class="i i5">
+            <img src="https://images.unsplash.com/photo-1682685797527-63b4e495938f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHwzMXx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=60" alt="" class="i i6">
+    
+        </div>
+    </div>
+</body>
+</html>

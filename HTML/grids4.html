@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid images</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .content{
+            display: grid;
+            grid-template-areas: "img1 img2 img2"
+                                 "img3 img2 img2"
+                                 "img4 img5 img6";
+            width: 40%;
+        }
+        .content .i{
+            object-fit: cover;
+            width: 100%;
+            
+            
+        }
+        .section1 .content .i1{
+            grid-area: img1;
+        }
+        .section1 .content .i2{
+            grid-area: img2;
+        }
+        .section1 .content .i3{
+            grid-area: img3;
+        }
+        .section1 .content .i4{
+            grid-area: img4;
+        }
+        .section1 .content .i5{
+            grid-area: img5;
+        }
+        .section1 .content .i6{
+            grid-area: img6;
+        }
+        .section1{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="section1">
+        <div class="content">
+            <img src="https://images.unsplash.com/photo-1682686579976-879b74d6d7ea?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHw0MXx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" class="i i1">
+            <img src="https://images.unsplash.com/photo-1682687981630-cefe9cd73072?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHw0Nnx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" class="i i2">
+            <img src="https://images.unsplash.com/photo-1682685797743-3a7b6b8d8149?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHw1MXx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" class="i i3">
+            <img src="https://images.unsplash.com/photo-1682687220211-c471118c9e92?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHw1Nnx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" class="i i4">
+            <img src="https://images.unsplash.com/photo-1683009427666-340595e57e43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHw2Nnx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" class="i i5">
+            <img src="https://images.unsplash.com/photo-1682687221080-5cb261c645cb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDF8MHxlZGl0b3JpYWwtZmVlZHw3MXx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" class="i i6">
+    
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Switch Case in JS</title>
+</head>
+<body>
+    <h1>Switch Cases in JS</h1>
+    <script>
+        let value = 23;
+        console.log(typeof value)
+        switch(typeof value){
+            case "string" : console.log("The Value is String..!");
+            break;
+            case "number" : console.log("The Value is Number..!")
+            break;
+            case "boolean" : console.log("The Value is Boolean..!");
+            break;
+            case "object" : console.log("The Value is Object..!")
+            break;
+            case "undefined" : console.log("The Value is Undefined..!")
+            break;
+            default : console.log("Please Enter a valid data..!")
+
+        }
+        let day= 5
+        switch(day){
+            case 1 : console.log("Monday")
+            break;
+            case 2 : console.log("Tuesday")
+            break;
+            case 3 : console.log("Wednesday")
+            break;
+            case 4 : console.log("Thursday")
+            break;
+            case 5 : console.log("Friday")
+            break;
+            case 6 : console.log("Saturday")
+            break;
+            case 7 : console.log("Sunday")
+            break;
+            default  : console.log("Please enter a valid  data!!")
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: black;
+        }
+        .spec{
+            background-color: aqua;
+            height: 200px;
+            width: 200px;
+            display: flex;
+            animation-name: one;
+            animation-duration: 10s;
+            align-items: center;
+            animation-iteration-count: infinite;
+        }
+            @keyframes one{
+                0%{
+                    background-color: brown;
+                }
+                25%{
+                    transform: translatex(1000px) scale(1.7);
+                    border-radius: 50%;
+                }
+                50%{
+                    background-color: cadetblue;
+                    border-radius: 50%;
+                    transform: translate(1000px,500px) scale(1.5)
+                }
+                75%{
+                    transform: translate(0px,500px) scale(0.5);
+                    border-radius: 50%;
+                    background-color:#f0f8ff ;
+                }
+        }
+        img{
+            margin-left: 50px;
+        }  
+        h1{
+            text-align: center;
+            margin-top: 10%;
+            color: #f0f8ff;
+            background-color: aquamarine;
+        }   
+    </style>
+</head>
+<body>
+    <div class="spec">
+        <img src="../images/images (3).jpeg" alt="" width="100px" height="100px">
+</div>
+<h1>Animation</h1>
+</body>
+</html>

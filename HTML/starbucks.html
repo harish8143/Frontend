@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0%;
+            margin: 0%;
+            box-sizing: border-box;
+        }
+        .navbar{
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            background-color: rgb(16, 16, 16);
+            align-items: center;
+            position: fixed;
+        }
+        .navbar .logo2 ul {
+            display: flex;
+            list-style-type: none;
+        }
+        .navbar .logo2 ul li a{
+            padding: 30px;
+            text-decoration: none;
+            color: rgb(178, 134, 134);
+            font-size: 17px;
+        }
+        .navbar .logo2 ul li a:hover{
+            background-color: white;
+        }
+        .navbar2{
+            width: 100%;
+            display: flex;
+            background-color:rgb(45, 41, 66);
+            height: 80px;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+        @media (min-width:500px) and (max-width:800px){
+            .navbar{
+                width: 100vw;
+            }
+            .navbar2{
+                position: fixed;
+            }
+            .section{
+                width: 100%;
+                height: 100%;
+            }
+            .section .section1{
+                flex-wrap: wrap;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo1" >
+            <img src="data:image/jpeg;base64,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" alt="" style="border-radius: 50%" width="70px" height="70px"; >
+        </div>
+        <div class="logo2">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Gift</a></li>
+                <li><a href="">Order</a></li>
+                <li><a href="">Pay</a></li>
+                <li><a href="">Store</a></li>
+            </ul>
+        </div>
+        <div class="logo3" >
+            <img src="https://cdn-icons-png.flaticon.com/128/1086/1086916.png" alt="" style="width: 25px;position: relative;top: 10px;left: 35px;">
+           <input type="text" placeholder="Looking for something specific?" style="width: 250px; height: 40px; text-align: center;border-radius: 20px;">
+        </div>
+        <div class="logo4" >
+            <img src="https://cdn-icons-png.flaticon.com/128/1946/1946429.png" alt="" style="width: 40px;">
+        </div>
+    </div>
+    <div class="navbar2" style="position: relative;top: 75px;">
+        <div class="logo1">
+            <h1 style="font-size: 25px;margin-right: 400px;color: white;">Avail benifits!Sign up for My Starbucks Rewards.</h1>
+        </div>
+        <div class="logo2">
+            <button style="width: 80px; height: 30px;border-radius: 20px;">Know More</button>
+        </div>
+    </div>
+    <div class="section">
+        <div class="section1" style="width: 100%;margin-top: 75px;">
+            <div class="content1" style="margin-top: 20px;margin-left: 60px;color:rgb(45, 41, 66) ;">
+                <h1>Handcrafted Curations</h1>
+            </div>
+            <div class="content2" style="display: flex;justify-content: space-evenly;margin-top: 30px;">
+                <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjd8fGRyaW5rfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="" style="width: 100px;height: 100px;border-radius: 50%;margin-left: 100px;">
+                <p style="position: relative;top: 110px;right: 120px;color: black;"><b>Best Seller</b></p>
+                <img src="https://images.unsplash.com/photo-1569161238483-4c6375c59d68?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGNvZmVlfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt=""  style="width: 100px;height: 100px;border-radius: 50%;">
+                <p style="position: relative;top: 110px;right: 110px;"><b>Drinks</b></p>
+                <img src="https://plus.unsplash.com/premium_photo-1667682209935-b6c87cced668?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YnVyZ2VyfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt=""  style="width: 100px;height: 100px;border-radius: 50%;">
+                <p style="position: relative;top: 110px;right: 100px;"><b>Food</b></p>
+                <img src="https://plus.unsplash.com/premium_photo-1668972393852-4c1adf9687c3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGN1cHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt=""  style="width: 100px;height: 100px;border-radius: 50%;">
+                <p style="position: relative;top: 110px;right: 115px;"><b>Merchandise</b></p>
+                <img src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGNvZmZlZSUyMGJhZ3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt=""  style="width: 100px;height: 100px;border-radius: 50%;">
+                <p style="position: relative;top: 110px;right: 115px;"><b>Coffee At Home</b></p>
+                <img src="https://plus.unsplash.com/premium_photo-1683121268552-c664db6d9d56?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fFJlYWR5JTIwdG8lMjBlYXR8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=900&q=60" alt=""  style="width: 100px;height: 100px;border-radius: 50%;">
+                <p style="position: relative;top: 110px;right: 110px;"><b>Ready To Eat</b></p>
+            </div>
+        </div>
+        <div class="section2" style="display: flex;margin-top: 180px;margin-left: 120px;  width: 82%;justify-content: space-between;background-color: rgb(221, 106, 64);border-radius: 10px;">
+            <div class="content1" style="position: relative;top: 90px;left: 10px;">
+                <img src="https://images.unsplash.com/photo-1637290742802-3c8a0f5bd49b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fFN0YXJidWNrc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" style="width: 100px;height: 100px;">
+            </div>
+            <div class="content2" style="margin-left: 20px;">
+                <p>The Beloved Comeback Of  </p>
+                <h1>Pumpkin Spice Menu</h1>
+                <p>The envelope in the criteria is unable to find the following option and flaticon</p>
+                <!-- <P>Experience in the following the option in the cofee cafe </P> -->
+                <p>Experience the esssence of autumn with our best-selling-star,now available as Frappucino,Latte,and Nitro <br>Brew!</p><br><br>
+                <p>Starting From</p><br>
+                <p>Rs.400.00</p>
+            </div>
+            <div class="content3" style="margin-right: 100px;margin-top: 120px;">
+                <button style="width: 200px;height: 50px;border-radius: 30px;background-color: green;color: white;">Order Now</button>
+            </div>
+           <div class="content4">
+            <img src="https://cdn-icons-png.flaticon.com/128/8804/8804952.png" alt="" style="width: 50px;position: relative;top: 70px;right: 1100px;">
+            <img src="https://cdn-icons-png.flaticon.com/128/5690/5690084.png" alt="" style="width: 50px;position: relative;left: 75px;top: 15px;">
+           </div>
+        </div>
+        <div class="section3" style="margin-left: 150px ;">
+            <div class="content1" style="position: relative;left: 50px;top:100px;">
+                <h1><b>Latest Offerings</b></h1>
+            </div>
+            <div class="matter" style="display: flex;margin-right: 290px;">
+            <div class="content2" style="border: 1px solid;width: 342px;height: 450px;margin-top: 150px;border-radius: 10px;margin-right: 65px;">
+                <img src="https://plus.unsplash.com/premium_photo-1663924211270-554af10b69ce?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGNvZmVlfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="" style="width: 340px;height: 200px;border-radius: 10px;">
+                <button style="width: 20px;background-color: rgb(22, 224, 22);color:rgb(73, 210, 73);">c</button>
+                <p style="background-color: grey;width: 20%;color: rgb(132, 196, 132);border-radius: 10px;font-size: 12px;position: relative;bottom: 20px;left: 20px;">New Launch</p>
+                <h1 style="font-size: 30px;"><b>Pumpkin Spice Latte</b></h1>
+                <p style="font-size: 10px;">SHORT(230ML)</p><br>
+                <p>Our signature espresso and steamed milk with the celebrated flavor <br>combination of pumkin,cinnamon,nutmeg...</p><br><br>
+                <p style="position: relative;bottom: 10px;">RS.414.75</p>
+                <button style="width: 100px;height: 30px;border-radius: 10px;background-color: green;color: white;position: relative;left: 200px;bottom: 35px;">Add Item</button>
+            </div>
+            <div class="content3" style="border: 1px solid;width: 342px;height: 450px;margin-top: 150px;border-radius: 10px;margin-right: 65px;">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8aWNlZCUyMGNvZmZlZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" style="width: 340px;height: 200px;border-radius: 10px;">
+                <button style="width: 20px;background-color: rgb(22, 224, 22);color:rgb(73, 210, 73);position: relative;top: 10px;left: 20px;">c</button><br><br>
+                <h1 style="font-size: 30px;"><b>Iced Pumpkin Spice Latte</b></h1>
+                <p style="font-size: 10px;">TALL(Iced Pumpkin Spice Latte)</p><br>
+                <p>Our signature espresso and steamed milk with the celebrated flavor <br>combination of pumkin,cinnamon,nutmeg...</p><br><br>
+                <p style="position: relative;bottom: 10px;">RS.456.75</p>
+                <button style="width: 100px;height: 30px;border-radius: 10px;background-color: green;color: white;position: relative;left: 200px;bottom: 35px;">Add Item</button>
+            </div>
+            <div class="content4"  style="border: 1px solid;width: 342px;height: 450px;margin-top: 150px;border-radius: 10px;">
+                <img src="https://images.unsplash.com/photo-1512666452448-a3062de2814f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8cHVtcGtpbiUyMGljZSUyMGNyZWFtfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="" style="width: 340px;height: 200px;border-radius: 10px;">
+                <button style="width: 20px;background-color: rgb(22, 224, 22);color:rgb(73, 210, 73);">c</button>
+                <p style="background-color: grey;width: 20%;color: rgb(132, 196, 132);border-radius: 10px;font-size: 12px;position: relative;bottom: 20px;left: 20px;">New Launch</p>
+                <h1 style="font-size: 30px;"><b>Pumpkin Spice Frappuccino</b></h1>
+                <p style="font-size: 10px;">TALL(Iced Pumpkin Spice Frappuccino)</p><br>
+                <p>Our signature espresso and steamed milk with the celebrated flavor <br>combination of pumkin,cinnamon,nutmeg...</p><br><br>
+                <p style="position: relative;bottom: 10px;">RS.483.75</p>
+                <button style="width: 100px;height: 30px;border-radius: 10px;background-color: green;color: white;position: relative;left: 200px;bottom: 50px;">Add Item</button>
+            </div>
+            <div class="content5">
+                <img src="https://cdn-icons-png.flaticon.com/128/8804/8804952.png" alt="" style="width: 50px;position: relative;top: 360px;right: 1180px;">
+            <img src="https://cdn-icons-png.flaticon.com/128/5690/5690084.png" alt="" style="width: 50px;position: relative;right:20px ;top: 305px;">
+            </div>
+        </div>
+        </div>
+        <div class="section4" style="margin-top: 100px;background-color: rgb(222, 215, 215);">
+            <div class="content1" style="margin-left: 130px;">
+                <h1><b>Barista Recommends</b></h1>
+            </div>
+            <div class="matter2" style="display: flex;">
+            <div class="content5" style="display: flex;height: 200px;margin-left: 140px;margin-top: 60px;border: 1px solid;width: 400px;border-radius: 10px;background-color:  rgb(119, 114, 114);">
+                <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c3RyYXdiZXJyeSUyMG1pbGtzaGFrZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" style="width: 100px;height: 80px;margin-left: 5px;">
+                <button style="width: 15px;height: 15px;border-color: green;color: green;background-color: green;position: relative;top: 5px;left: 10px;">0</button>
+                <h1 style="margin-top: 20px;font-size: 20px;"><b>Strawberry Milkshake</b></h1>
+                <p style="position: relative;top: 65px;right: 100px;">Tall Strawberry Milk</p>
+                <p style="position: relative;top: 150px;right: 260px;">Rs.367.87</p>
+                <button style="width: 190px;height: 50px;border-radius: 10px;position: relative;top: 140px;right: 50px;background-color: green;color: white;">Add Item</button>
+            </div>
+            <div class="content6" style="display: flex;height: 200px;margin-left: 140px;margin-top: 60px;border: 1px solid;width: 400px;border-radius: 10px;background-color:  rgb(119, 114, 114);">
+                <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c3RyYXdiZXJyeSUyMG1pbGtzaGFrZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" style="width: 100px;height: 80px;margin-left: 5px;">
+                <button style="width: 15px;height: 15px;border-color: green;color: green;background-color: green;position: relative;top: 5px;left: 10px;">0</button>
+                <h1 style="margin-top: 20px;font-size: 20px;"><b>Vannila Milkshake</b></h1>
+                <p style="position: relative;top: 65px;right: 100px;">Tall Strawberry Milk</p>
+                <p style="position: relative;top: 150px;right: 260px;">Rs.367.87</p>
+                <button style="width: 190px;height: 50px;border-radius: 10px;position: relative;top: 140px;right: 50px;background-color: green;color: white;">Add Item</button>
+            </div>
+            <div class="content7">
+                <p style="margin-left: 190px;color: green;">View Menu</p>
+            </div>
+        </div>
+        </div>
+        <div class="section5" style="margin-top: 100px;margin-left: 140px;">
+            <div class="content1">
+                <h1>Learn more about the world of coffee! </h1>
+            </div>
+            <div class="content2" style="border: 1px solid;width: 1150px;text-align: center;height: 600px;background-color: black;margin-top: 50px;">
+                <img src="https://images.unsplash.com/photo-1520014380140-c48c62c3ac38?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YSUyMG1hbiUyMHdpdGglMjBiYWNrZ3JvdW5kJTIwY29mZWV8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=900&q=60" alt="">
+                <p style="border: 1px solid;width: 100px;position: relative;bottom: 580px;left: 80px;border-radius: 10px;background-color: green;color: white;">Coffee Culture</p>
+                <h1 style="position: relative;bottom: 300px;right: 200px;color: white;"><b>Coffee With A Conscience</b></h1>
+                <p style="position: relative;bottom: 250px;right: 40px;color: white;">With a quzlity and transperency at its core,the Starbucks'C.A.F.E. Program is brewing a sustainable coffee culture. </p>
+                <button style="width: 100px;height: 30px;border-radius: 10px;background-color: green;color: white;position: relative;bottom: 200px;right: 250px;">Learn More</button>
+                <p style="position: relative;bottom: 750px;left: 490px;color: green;">Discover More</p>
+            </div>
+        </div>
+        <div class="footer" style="display: flex;margin-top: 100px;justify-content: space-around;background-color: rgb(113, 100, 187);color: white;height: 100%;">
+            <div class="content1">
+                <img src="https://cdn-icons-png.flaticon.com/128/5977/5977591.png" alt="" style="width: 100px;">
+            </div>
+            <div class="content2">
+                <h1>About Us</h1><br>
+                <p>Our Heritage</p><br>
+                <p>Coffeehouse</p><br>
+                <p>Our Company</p>
+            </div>
+            <div class="content3">
+                <h1>Responsiblity</h1><br>
+                <p>Community</p><br>
+                <p>Ethical Sourcing</p><br>
+                <p>Environment</p><br>
+                <p>Diversity</p>
+            </div>
+            <div class="content4">
+                <h1>Quick Links</h1><br>
+                <p>Privacy Policy</p><br>
+                <p>Starbucks Reward Day Offer</p><br>
+                <p>Delivery</p><br>
+                <p>Season's Gifting</p><br>
+                <p>Careers</p><br>
+                <p>Customer Service</p><br>
+                <p>FAQ's</p><br>
+                <p>Offer of Beverage <br> Subscription at Starbucks.</p>
+            </div>
+            <div class="content5">
+                <h1>Social Media</h1>
+                <img src="https://cdn-icons-png.flaticon.com/128/1384/1384031.png" alt="" style="width: 30px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/2175/2175193.png" alt="" style="width: 30px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/1384/1384017.png" alt="" style="width: 30px;">
+            </div>
+            <div class="content6" style="border: 1px solid;height: 50px;background-color: white;margin-top: 30px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/0/747.png" alt="" style="width: 30px;">
+                <button style="border: none;">Download On The App Store</button>
+            </div>
+            <div class="content7" style="border: 1px solid;height: 50px;background-color: white;margin-top: 100px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/300/300218.png" alt="" style="width: 30px;">
+                <button style="border: none;">Download on The Play Store</button>
+            </div>
+        </div>
+        <div class="footer2" style="display: flex;margin-top: 1px;background-color:  rgb(113, 100, 187);">
+            <div class="content8" style="display: flex; ">
+                <p style="margin-right: 10px;">Web Accessibility</p> | <br>
+                <p>Privacy Statement</p> |  <br>
+                <p>Terms Of Uses</p>     | <br>
+                <p>Contact Us</p>
+                <p style="margin-left: 500px;">@2023 Starbucks Coffee Company.All Rights Reserved.</p>
+            </div>
+        </div>
+       
+        
+    </div>
+    
+</body>
+</html>

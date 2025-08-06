@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checking in the Task Br</title>
+</head>
+<body>
+    
+    <!-- <div class="container">
+        <button class="btn-update">
+            onChange
+        </button>
+    </div>
+
+    <script>
+        let updatedValue=document.getElementsByClassName(".btn-update")
+        function updatedValue(){
+            alert("working");
+        }
+    </script> -->
+    <button onclick="showAlert()">Click Me</button>
+
+    <div class="container">
+        <img src="../Images/homepage_people_section.jpg" alt="" width="300px">
+        <button  onclick="updatedInput()">click</button>
+    </div>
+
+    <script>
+        let myImage=document.querySelector(".conatiner img")
+        // let updatedInput=document.querySelector(".update")
+        function showAlert() {
+            alert("Hello! You clicked the button.");
+        }
+        function updatedInput(){
+            myImage.src="https://www.thewowstyle.com/wp-content/uploads/2015/01/nature-images..jpg";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cat using Java Script</title>
+    <link rel="stylesheet" href="../CSS/cat.css">
+</head>
+<body>
+ <div class="main">
+     <div class="container" >
+       <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-dynamic-webapps/bulb-go-on-img.png" alt="" width="200px" class="bulb-on">
+       <img src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-dynamic-webapps/cat-img.png" alt="" width="200px" class="cat-img">
+    </div>
+    <div class="container2">
+        <h1 class="heading">Switched On</h1>
+        <button class="off-btn" onclick="offFunction()">Off</button>
+        <button class="on-btn" onclick="onFunction()">On</button>
+    </div>
+</div>
+<!-- <script src="../JavaScript/cat.js"> -->
+    <script>
+        let lightOn=document.querySelector(".bulb-on")
+let eyesOpen=document.querySelector(".cat-img")
+let content=document.querySelector(".heading")
+let offSwitch=document.querySelector(".off-btn")
+let onSwitch=document.querySelector(".on-btn")
+
+function offFunction(){
+lightOn.src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-dynamic-webapps/bulb-go-off-img.png"
+eyesOpen.src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-dynamic-webapps/cat-eyes-img.png"
+let oldValue=content.innerText
+content.innerText="switchedOff"
+offSwitch.style.backgroundColor="grey"
+onSwitch.style.backgroundColor="green"
+
+}
+function onFunction(){
+lightOn.src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-dynamic-webapps/bulb-go-on-img.png"
+eyesOpen.src="https://d1tgh8fmlzexmh.cloudfront.net/ccbp-dynamic-webapps/cat-img.png"
+let oldValue=content.innerText
+let latestValue="sitchedOn"
+content.innerText=latestValue
+offSwitch.style.backgroundColor="red"
+onSwitch.style.backgroundColor="grey"
+}
+</script>
+    
+</body>
+</html>

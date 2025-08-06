@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fetching data through JavaScript</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        body{
+            text-align: center;
+        }
+        .parent{
+            display: flex;
+            justify-content: space-around;
+        }
+        .container{
+            border: 1px solid;
+            width: 200px;
+            height: 200px;
+            padding: 10px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .container p{
+            padding: 10px;
+        }
+        .container ol {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Fetching the data and usier Id</h1>
+    <div class="container">
+    <!-- <div class="container">
+        <p>id:</p>
+        <p>userId:</p>
+        <p>date:</p>
+        <ol>
+            <li>productId:</li>
+            <li>quantity:</li>
+        </ol>
+    </div> -->
+</div>
+
+<script>
+    let passingElement=document.querySelector(".container")
+    fetch('https://fakestoreapi.com/carts')
+    .then(Response => Response.json())
+    .then(Data =>{
+        let data1="";
+        Data.map((value) =>{
+            data1 +=`<div class="container">
+        <p>id:${value.id}</p>
+        <p>userId:${value.userId}</p>
+        <p>date:${value.date}</p>
+        <p>productId:${value.products[0].productId}</p>
+        <p>quantity:${value.products[0].quantity}</p>
+        <p>productId:${value.products[1].productId}</p>
+        <p>quantity:${value.products[1].quantity}</p>
+        <p>productId:${value.products[2].productId}</p>
+        <p>quantity:${value.products[2].quantity}</p>
+        
+    </div>`
+    passingElement.innerHTML=data1
+
+        })
+
+    })
+</script>
+    
+  
+    
+</body>
+</html>

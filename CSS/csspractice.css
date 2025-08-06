@@ -1,0 +1,36 @@
+h1{
+    color: rgb(196, 161, 161);
+    background-color: black;
+    text-align: center;
+    font-size: 40px;
+    padding: 10px;
+    border: 2px solid yellowgreen;
+}
+.First{
+    color: aqua;
+    background-color: blue;
+    border: 2px solid black;
+    text-align: center;
+    padding: 5px;
+}
+.second{
+    color: aqua;
+    background-color: blue;
+    border: 2px solid black;
+    
+    padding: 5px;
+}
+.third{
+    color: aqua;
+    background-color:brown;
+    border: 2px solid black;
+    text-align: center;
+    padding: 5px
+}
+.fourth{
+    color: brown;
+    background-color: blue;
+    border: 2px solid black;
+    text-align: center;
+    padding: 5px;
+}

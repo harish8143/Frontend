@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Images in JavaScript  </title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100vh;
+           
+        }
+        .container h1{
+            text-align: center;
+        }
+        .container .gallery{
+            text-align: center;
+            flex-wrap: wrap;
+        }
+        .container .gallery img{
+            width: 300px;
+            height: 200px;
+            padding: 5px;
+        }
+        .container .gallery img:hover{
+            transform: scale(0.7)rotate(15deg);
+        } 
+        .container .popup{
+            position: absolute;
+            top: 0%;
+            left: 0%;
+            background-color:rgba(0,0,0,0.6);
+            width: 100%;
+            height: 100vh;
+            display: none;
+        }
+        .container .popup .popup-img{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%,-50%);
+            width: 600px;
+        }
+        .container .popup .icon{
+            position: absolute;
+            top: 40px;
+            right: 60px;
+            font-size: 40px;
+            font-weight: 900;
+            color: #fff;
+            cursor: pointer;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Images in Gallery</h1>
+        <div class="gallery">
+            <img src="https://plus.unsplash.com/premium_photo-1661869085660-3252fcd3e505?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YmlrZXN8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8YmlrZXN8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1622185135505-2d795003994a?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YmlrZXN8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1627366197691-e0d5cee520bd?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1610100177133-cb4788574137?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1609174470568-ac0c96458a67?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1568816642854-e5a99030f9af?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzZ8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1627062598433-016841c1f1e6?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzV8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1610697180268-8a279a15ff7c?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDB8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1623999691691-c3753224836e?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTB8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1611919183154-b9c66b46af01?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDd8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+            <img src="https://images.unsplash.com/photo-1620193827194-6ce9e26d668d?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTF8fGJpa2VzfGVufDB8fDB8fHww" alt="">
+        </div>
+        <div class="popup">
+            <img src="https://images.unsplash.com/photo-1622274345248-4c21f7c797b1?auto=format&fit=crop&q=60&w=900&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjB8fGJpa2VzfGVufDB8fDB8fHww" alt="" class="popup-img" >
+            <span class="icon">&times;</span>
+        </div>
+    </div>
+    <script>
+        let images=document.querySelectorAll(".gallery img")
+        let popupElement=document.querySelector(".popup")
+        let closingTab=document.querySelector(".icon")
+        let gettingImage=document.querySelector(".popup-img")
+
+        for(content of images){
+            content.onclick=function(){
+               popupElement.style.display="block"
+               gettingImage.src=this.getAttribute("src")
+            }
+        }
+        closingTab.onclick = function(){
+            popupElement.style.display="none"
+        }
+
+      
+       
+    </script>
+   
+    
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grids in css</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .content{
+            display: grid;
+            grid-template-areas: "img1 img1 img1"
+                                 "img2 img3 img4"
+                                 "img5 img5 img5"
+                                 "img6 img6 img6";
+           width: 40%;
+        }
+        .content .i{
+            object-fit: cover;
+            width: 100%;
+            color: white;
+        }
+        .section .content .i1{
+            grid-area: img1;
+            background-color: aqua;
+            height: 50px;
+        }
+        .section .content .i2{
+            grid-area: img2;
+            background-color: rgb(210, 40, 10);
+            height: 200px;
+        }
+        .section .content .i3{
+            grid-area: img3;
+            background-color: rgb(194, 179, 15);
+            height: 200px;
+        }
+        .section .content .i4{
+            grid-area: img4;
+            background-color: rgb(6, 165, 11);
+            height: 200px;
+        }
+        .section .content .i5{
+            grid-area: img5;
+            background-color: rgb(82, 9, 97);
+            height: 250px;
+        }
+        .section .content .i6{
+            grid-area: img6;
+            background-color: rgb(4, 37, 104);
+            height: 50px;
+        }
+        .section{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        @media (min-width:600px) and (max-width:800px){
+            .content{
+                display: flex;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="section">
+        <div class="content">
+            <div class="i i1"><p>Free css layout</p></div>
+            <div class="i i2"><p>Content Here</p></div>
+            <div class="i i3"><p>Content</p></div>
+            <div class="i i4"><p>Content</p></div>
+            <div class="i i5">Secondary Coloumn</div>
+            <div class="i i6"><p>Footer</p></div>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,33 @@
+.parent{
+   
+    position: relative;
+    border: 1px solid black;
+    height: 100vh;
+    overflow: hidden;
+    /* display: flex;
+    align-items: center; */
+
+}
+.solid-circle{
+    height: 750px;
+    width: 750px;
+    background: rgb(130, 114, 201);
+    border-radius: 50%;
+    position: absolute;
+    right: -370px;
+    top: -120px;
+    z-index: 1;
+}
+.Expensive{
+    
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+    z-index: 2;
+}
+.mainContent
+{
+    position: relative;
+    top: 300px;
+}

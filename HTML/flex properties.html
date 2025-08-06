@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>flex</title>
+        <style>
+            .main{
+                display: flex;
+                justify-content: space-around;
+                background-color: aqua;
+                flex-wrap: wrap;
+            }
+            .main .logo{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+                background: linear-gradient(pink,blue,yellow);
+            }
+            .main .logo img{
+                width: 200px;
+            }
+            .main .logo2{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+                background: linear-gradient(yellow,red,white,green);
+            }
+            .main .logo2 img{
+                width: 200px;
+            }
+            .main .logo3{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+                background: linear-gradient(yellow,red,black,violet);
+            }
+            .main .logo3 img{
+                width: 200px;
+            }
+            .main .logo4{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+                background: linear-gradient(red,blue,green);
+            }
+            .main .logo4 img{
+                width: 200px;
+            }
+            .main1{
+                display: flex;
+                justify-content: space-around;
+                margin-top: 10px;
+                background-color: blueviolet;
+                justify-content: flex-end;
+            }
+            .main1 .logo{
+                width: 250px;
+                border: 2px solid rgb(188, 148, 16);
+                text-align: center;
+                background: radial-gradient(pink,blue,yellow);
+            }
+            .main1 .logo img{
+                width: 200px;
+            }
+            .main1 .logo2{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+                background: radial-gradient(yellow,red,white,green);
+            }
+            .main1 .logo2 img{
+                width: 200px;
+            }
+            .main1 .logo3{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+                background: radial-gradient(red,blue,green);
+            }
+            .main1 .logo3 img{
+                width: 200px;
+            }
+            .main1 .logo4{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+                background: radial-gradient(yellow,red,black,violet);
+            }
+            .main1 .logo4 img{
+                width: 200px;
+            }
+            .main2{
+                display: flex;
+                justify-content: space-around;
+                margin-top: 10px;
+                background-color: rgb(102, 9, 130);
+                justify-content: flex-start;
+            }
+            .main2 .logo{
+                width: 250px;
+                border: 2px solid rgb(188, 148, 16);
+                text-align: center;
+            }
+            .main2 .logo img{
+                width: 200px;
+            }
+            .main2 .logo2{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+            }
+            .main2 .logo2 img{
+                width: 200px;
+            }
+            .main2 .logo3{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+            }
+            .main2 .logo3 img{
+                width: 200px;
+            }
+            .main2 .logo4{
+                width: 250px;
+                border: 2px solid red;
+                text-align: center;
+            }
+            .main2 .logo4 img{
+                width: 200px;
+            }
+            .main3{
+                display: flex;
+                margin-top: 5px;
+                background-color: chocolate;
+                flex-direction: row-reverse;
+            }
+            .main3 .num1{
+                width: 200px;
+                height: 200px;
+                border: 1px solid;
+            }
+            .main3 .num2{
+                width: 200px;
+                height: 200px;
+                border: 1px solid;
+            }
+            .main3 .num3{
+                width: 200px;
+                height: 200px;
+                border: 1px solid;
+            }
+            .main3 .num4{
+                width: 200px;
+                height: 200px;
+                border: 1px solid;
+            }
+        </style>
+    </head>
+    <body>
+        
+        <div class="main">
+            <div class="logo">
+                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHdhdGNoZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Watch</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo2">
+                <img src="https://images.unsplash.com/photo-1476846764689-14e2b6b2f133?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c3BlY3RzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Spects</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo3">
+                <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHNob2VzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Shoes</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo4">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHJpbmdzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Ring</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+        </div>
+        <div class="main1">
+            <div class="logo">
+                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHdhdGNoZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Watch</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo2">
+                <img src="https://images.unsplash.com/photo-1476846764689-14e2b6b2f133?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c3BlY3RzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Spects</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo3">
+                <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHNob2VzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Shoes</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo4">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHJpbmdzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Ring</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+        </div>
+        <div class="main2">
+            <div class="logo">
+                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHdhdGNoZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Watch</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo2">
+                <img src="https://images.unsplash.com/photo-1476846764689-14e2b6b2f133?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c3BlY3RzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Spects</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo3">
+                <img src="https://images.unsplash.com/photo-1595341888016-a392ef81b7de?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fHNob2VzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Shoes</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+            <div class="logo4">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fHJpbmdzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="">
+                <h1>Ring</h1>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus, atque.</p>
+                <a href="">Click Here</a><br><br>
+                <button>Submit</button>
+            </div>
+        </div>
+        <div class="main3">
+            <div class="num1">
+                <h1>c1</h1>
+            </div>
+            <div class="num2">
+               <h1>c2</h1>
+            </div>
+            <div class="num3">
+                 <h1>c3</h1>
+            </div>
+            <div class="num4">
+               <h1>c4</h1>
+            </div>
+        </div>
+
+    </body>
+</html>

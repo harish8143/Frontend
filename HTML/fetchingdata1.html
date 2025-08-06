@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fetching data through api </title>
+</head>
+<style>
+    *{
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+    }
+    h1{
+        text-align: center;
+    }
+    .container{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        
+
+    }
+    .card{
+        width: 300px;
+        height: 200px;
+        border: 1px solid;
+        border-radius: 10px;
+        text-align: center;
+        margin-top: 30px;
+    }
+    .card p{
+        padding: 10px;
+    }
+</style>
+<body>
+    <h1>Client Details</h1>
+    <div class="container">
+        <!-- <div class="card">
+            <p>id</p>
+            <p>name</p>
+            <p>username</p>
+            <p>email</p>
+            <p>address</p>
+        </div> -->
+        
+    </div>
+    <script>
+        let rootElement=document.querySelector(".container")
+        fetch('https://jsonplaceholder.typicode.com/users')
+        .then(Response => Response.json())
+        .then(Data =>{
+            let data1 ="";
+            Data.map((value) =>{
+                data1 +=`<div class="card">
+            <p>id:${value.id}</p>
+            <p>name:${value.name}</p>
+            <p>username"${value.username}</p>
+            <p>email:${value.email}</p>
+            <p>address:${value.address}</p>
+        </div>`
+        rootElement.innerHTML= data1
+
+            })
+        })
+
+    </script>
+    
+</body>
+</html>

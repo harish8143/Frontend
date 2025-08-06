@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .container {
+            height: 100vh;
+        }
+        .container h1{
+            text-align: center;
+        }
+        .container .gallery{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .container .gallery img{
+            width: 300px;
+            height: 200px;
+        }
+        .container .gallery img:hover{
+            transform: scale(0.7);
+        }
+        .popUp{
+           display: none;
+        }
+        .container .popUp img{
+            width: 500px;
+            position: absolute;
+            top: 150px;
+            left: 470px;
+            background-color: rgba(0,0,0);
+        }
+        .container .popUp  .span{
+            font-size: 50px;
+            font-weight: 900;
+            position: absolute;
+            top: 50px;
+            right: 50px;
+            cursor: pointer;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My Collection</h1>
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8U3BvcnRzJTIwQmlrZXxlbnwwfHwwfHx8MA%3D%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1524591652733-73fa1ae7b5ee?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8U3BvcnRzJTIwQmlrZXxlbnwwfHwwfHx8MA%3D%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1621967390503-e3cd1f6b27fa?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://plus.unsplash.com/premium_photo-1663127493942-0213740edb49?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1541515303410-648f4a06a67a?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1496833649630-2d8435ff778d?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjZ8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1530881340191-57b6d6007852?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzB8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://plus.unsplash.com/premium_photo-1663040253525-0a758b7d4f3d?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mzd8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1609667587879-03bdb500e493?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzV8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1523375592572-5fa3474dda8b?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDJ8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://images.unsplash.com/photo-1621758321782-74d156140313?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDR8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+            <img src="https://plus.unsplash.com/premium_photo-1664303381858-ea6b3e43a84e?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDl8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="">
+        </div>
+        <div class="popUp">
+            <img src="https://images.unsplash.com/photo-1510228957367-be4a85ea7509?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NTh8fFNwb3J0cyUyMEJpa2V8ZW58MHx8MHx8fDA%3D" alt="" class="img">
+            <span class="span">&times</span>
+        </div>
+    </div>
+    <script>
+        let Images =document.querySelectorAll(".gallery img")
+        let popUpImage=document.querySelector(".popUp")
+        let closePopUp=document.querySelector(".span")
+        let displayImage=document.querySelector(".img")
+        for(img of Images){
+            img.onclick=function(){
+                popUpImage.style.display="block"
+                displayImage.src = this.getAttribute("src")
+                
+            }
+        }
+        closePopUp.onclick=function(){
+            popUpImage.style.display="none"
+        }
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.main{
+    background-color: aquamarine;
+    padding: 40px 80px;
+    text-align: center;
+    border-radius: 20px;
+}
+.main .value{
+    font-size: 50px;
+}
+.main button{
+    margin: 10px;
+    padding: 10px;
+    font-weight: bold;
+}
+.main .cv{
+    font-size: 55px;
+    color: white;
+}

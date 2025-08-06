@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model box in JavaScript</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100vh;
+            text-align: center;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            background: linear-gradient(green,rgb(140, 8, 8),orange);    
+        }
+        .div-form form{
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            gap: 5px; 
+            color: white;
+        }
+        .div-form form input{
+            padding: 10px;
+        }
+        form input:focus{
+            outline: 1px soldi green;
+            border-radius: 5px;
+        }
+        .Rbtn {
+            padding: 10px;
+            font-weight: 700;
+            border: 0;
+            border-radius: 10px;
+        }
+        .parent{
+           display: none;
+            border: 1px solid;
+            width: 400px;
+            height: 200px;
+            position: absolute;
+            top: 300px;
+            background-color: white;
+            border: 0;
+            border-radius: 10px;
+        }
+        .parent button{
+            padding: 10px;
+            font-size: 20px;
+            width: 100%;
+            background-color: green;
+        }
+        .parent img{
+            margin-top: -40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="div-form">
+            <h1>Registration Form</h1>
+    <form action="">
+         <label for="name">Enter your name:</label>
+         <input type="name" id="name" placeholder="Enter your name">
+         <label for="email">Enter your Email Id:</label>
+         <input type="email" id="email" placeholder="Enter your Email">
+         <label for="password">Create your password:</label>
+         <input type="password" id="password" placeholder="Create your password">
+         <label for="cp">Confirm your password:</label>
+         <input type="password" id="cp" placeholder="confirm your password">
+         <input type="button" value="Register" id="Rbtn" onclick="openParent()"> 
+       </div>
+    </form>
+        
+        <div class="parent">
+            <img src="https://tse1.mm.bing.net/th?id=OIP.r21eIITODM4FS8386S84QwHaFS&pid=Api&rs=1&c=1&qlt=95&w=155&h=110" alt="">
+            <h1>Thanks for submitting</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+            <button onclick="closingLayout()">ok</button>
+        </div>
+    </div>   
+    <script>
+        
+        let closingFont=document.querySelector(".parent")
+        let closingRegid=document.querySelector(".div-form")
+        function openParent(){
+            closingFont.style.display="block"
+            closingRegid.style.display="none"
+        }
+        function closingLayout(){
+            closingFont.style.display="none"
+        }
+
+    </script> 
+</body>
+</html>

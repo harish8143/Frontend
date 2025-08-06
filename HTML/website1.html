@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            width: 100vw;
+            height: 50px;
+            background-color: rgb(234, 226, 226);
+            align-items: center;
+            position: fixed;
+        }
+        .navbar .links ol{
+            display: flex;
+            margin-right: 200px;
+        }
+        .navbar .links ol li{
+          margin-right: 30px;
+          padding: 5px;
+          list-style-type: none;
+        }
+        .navbar .links ol li a{
+            text-decoration: none;
+        }
+        .navbar .links ol li  a:hover{
+            background-color: aqua;
+        }
+        .navbar .btn:hover{
+            background-color: aqua;
+        }
+        .navbar .btn{
+            margin-right: 20px;
+            padding: 10px;
+            border: 1px solid;
+            width: 80px;
+            background-color: white;
+            border-radius: 20px;
+            text-align: center;
+        }
+        .section1{
+            background-color: aqua;
+            height:100vh;
+            display: flex;
+            align-items: center;
+            text-align: center;
+        }
+        .section1 img{
+            height: 350px;
+            width: 350px;
+            border-radius: 50%;
+            margin-left: 100px;
+        }
+        .section1 .btn{
+            position: relative;
+            top: 200px;
+            right: 650px;
+            
+        }
+        .section1 .btn img{
+            width: 50px;
+            height: 50px;
+        }
+        .section2{
+            background-color: rgb(224, 216, 216);
+            width: 100vw;
+            height: 200px;
+            align-items: center;
+            text-align: center;
+        }
+        .section2 .content2{
+            position: relative;
+            bottom: 150px;
+        }
+        .section3{
+            width: 100vw;
+            height: 400px;
+            background-color: rgb(224, 216, 216) ;
+            display: flex;
+            
+        }
+        .section3 .content{
+            margin-left: 350px;
+        }
+        .section4{
+            width: 100vw;
+            height: 200px;
+            background-color:rgb(224, 216, 216) ;
+            text-align: center;
+           
+        }
+        .section4 .content2{
+            position: relative;
+            bottom: 130px;
+        }
+        .section5{
+            width: 100vw;
+            height: 600px;
+            background-color: rgb(224, 216, 216) ;
+            display: flex;
+        }
+        .section6{
+            width: 100vw;
+            height: 300px;
+            background-color: rgb(224, 216, 216) ;
+            text-align: center;
+        }
+        .section6 .content2{
+            position: relative;
+            bottom: 170px;
+        }
+        .section7{
+            width: 100vw;
+            height: 200px;
+            background-color:  rgb(224, 216, 216);
+            display: flex;
+        }
+        .section8{
+            width: 100vw;
+            height: 200px;
+            background-color: rgb(224, 216, 216) ;
+            text-align: center;
+        }
+        .section8 .content2{
+            position: relative;
+            bottom: 140px;
+        }
+        .section9 {
+            width: 100vw;
+            height: 400px;
+            background-color: rgb(224, 216, 216) ;  
+        }
+        .section9 .content1{
+            display: flex;
+        }
+        .section9 .content1 .matter1{
+            
+            width: 500px;
+            margin-left: 90px;
+            
+        }
+        .section9 .content1 .matter1 h1{
+            position: relative;
+            bottom: 40px;
+            left: 50px;
+            margin-left: 10px;
+           
+        }
+        .section9 .content1 .matter1 p{
+            position: relative;
+            bottom:10px;
+        }
+        .section9 .content1 .matter2{
+            
+            width: 500px;
+            margin-left: 90px;
+            
+        }
+        .section9 .content1 .matter2 h1{
+            position: relative;
+            bottom: 40px;
+            left: 50px;
+           
+           
+        }
+        .section9 .content1 .matter2 p{
+            position: relative;
+            bottom:10px;
+        }
+        .section9 .content1 .matter3{
+            
+            width: 500px;
+            margin-left: 90px;
+            
+        }
+        .section9 .content1 .matter3 h1{
+            position: relative;
+            bottom: 40px;
+            left: 50px;
+           
+           
+        }
+        .section9 .content1 .matter3 p{
+            position: relative;
+            bottom:10px;
+        }
+        .section9 .content2{
+            display: flex;
+            margin-top: 40px;
+        }
+        .section9 .content2 .matter1{
+            
+            width: 500px;
+            margin-left: 90px;
+            
+        }
+        .section9 .content2 .matter1 h1{
+            position: relative;
+            bottom: 40px;
+            left: 50px;
+            margin-left: 10px;
+           
+        }
+        .section9 .content2 .matter1 p{
+            position: relative;
+            bottom:10px;
+        }
+        .section9 .content2 .matter2{
+            
+            width: 500px;
+            margin-left: 90px;
+            
+        }
+        .section9 .content2 .matter2 h1{
+            position: relative;
+            bottom: 40px;
+            left: 50px;
+           
+           
+        }
+        .section9 .content2 .matter2 p{
+            position: relative;
+            bottom:10px;
+        }
+        .section9 .content2 .matter3{
+            
+            width: 500px;
+            margin-left: 90px;
+            
+        }
+        .section9 .content2 .matter3 h1{
+            position: relative;
+            bottom: 40px;
+            left: 50px;
+           
+           
+        }
+        .section9 .content2 .matter3 p{
+            position: relative;
+            bottom:10px;
+        }
+        .section10{
+            width: 100vw;
+            height: 150px;
+            background-color: rgb(224, 216, 216);
+            text-align: center;
+            align-items: center;
+        }
+        .section10 .logo2{
+            position: relative;
+            bottom: 140px;
+        }
+        .section11{
+            width: 100vw;
+            height: 100vh;
+            background-color: rgb(224, 216, 216) ;
+        }
+        .section11 .matter1{
+            text-align: center;
+        }
+        .section11 .content1{
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+        .section11 .content2{
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .section12{
+            width: 100vw;
+            height: 200px;
+            background-color: rgb(224, 216, 216);
+            text-align: center;
+        }
+        .section12 .logo2{
+            position: relative;
+            bottom: 140px;
+        }
+        .section13{
+            width: 100vw;
+            height: 400px;
+            background-color: rgb(224, 216, 216) ;
+            text-align: center;
+        }
+        .section13 .logo1{
+            text-align: center;
+            width: 400px;
+            position: relative;
+            left: 500px;
+        }
+        .section14{
+            width: 100vw;
+            height: 200px;
+            background-color:rgb(224, 216, 216) ;
+            text-align: center;
+        }
+        .section14 .logo2{
+            position: relative;
+            bottom: 130px;
+        }
+        .section15{
+            width: 100vw;
+            height: 500px;
+            background-color:rgb(224, 216, 216) ;
+            display: flex;
+            justify-content: space-around;
+        }
+        .section16{
+            width: 100vw;
+            height: 200px;
+            background-color:rgb(224, 216, 216) ;
+            text-align: center;
+        }
+        .section16 .logo2{
+            position: relative;
+            bottom: 130px;
+        }
+        .section17{
+            width: 100vw;
+            height: 300px;
+            background-color:rgb(224, 216, 216) ;
+            text-align: center;
+        }
+        .section17 .content1{
+            padding: 10px;
+            height: 10px;
+            border-radius: 10px;
+        }
+        .section18{
+            width: 100vw;
+            height: 500px;
+            background-color:rgb(87, 146, 87) ;
+            text-align: center;
+        }
+        .section18 .content1{
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo1">
+            <h1 style="margin-left: 50px;color: rgb(4, 117, 117);">Free</h1>
+        </div>
+        <div class="logo2">
+            <h1 style="position: relative; right:60px;">Folio</h1>
+        </div>
+        <div class="links">
+            <ol>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Quality</a></li>
+                <li><a href="">Skill</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">Portfolio</a></li>
+                <li><a href="">Review</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">Contact</a></li>
+            </ol>
+        </div>
+        <div class="btn">
+            <button >Hire Me</button>
+        </div>
+    </div>
+    <section>
+        <div class="section1">
+            <div class="img">
+                <img src="https://media.istockphoto.com/id/1132793414/photo/where-focus-goes-success-flows.webp?b=1&s=170667a&w=0&k=20&c=KA9hOmMaHtVANcgTf6HVbIz8jbu1sEmQhUqv8A0wk-k=" alt="">
+            </div>
+            <div class="content">
+                <p style="margin-right: 600px;">I'm</p>
+                <h1 style="font-size: 90px;margin-left: 30px;">KATE WINSLET</h1>
+                <h1 style="margin-right: 500px;">Web Disgner</h1>
+            </div>
+            <div class="btn">
+                <button style="padding: 15px;border-radius: 15px;position: relative;bottom: 20px;">Download CV</button>
+                <img src="https://cdn-icons-png.flaticon.com/128/527/527995.png" alt="">
+                
+            </div>
+        </div>
+        <div class="section2">
+            <div class="content1">
+                <h1 style="font-size: 200px;color: grey;">ABOUT ME</h1>
+            </div>
+            <div class="content2">
+                <h1 style="font-size: 50px;color: rgb(131, 214, 131);">ABOUT ME</h1>
+            </div>
+        </div>
+        <div class="section3">
+            <div class="img" style="width: 200px;margin-left: 100px;">
+                <img src="https://media.istockphoto.com/id/1132793414/photo/where-focus-goes-success-flows.webp?b=1&s=170667a&w=0&k=20&c=KA9hOmMaHtVANcgTf6HVbIz8jbu1sEmQhUqv8A0wk-k=" alt="">
+            </div>
+            <div class="content">
+                <h1>UI/UX Designer & Web Developer</h1>
+                <p>Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd sed ea lorem diam ea lorem eirmod duo sit ipsum. Amet dolor stet lorem diam dolor justo et dolor dolor dolor</p><br><br>
+                <p>Name:Kate Winslet</p>
+                <p>Degree:Master</p>
+                <p>Phone:+012 345 6789</p>
+                <p>Address:123 Street,New york,USA</p>
+            </div>
+            <div class="content2" style="position: relative;top: 120px;right: 200px;">
+                <p>Birthday:1 April 1990</p>
+                <p>Experience:10 years</p>
+                <p>Email:info@example.com</p>
+                <p>Freelance:Available</p>
+            </div>
+            <div class="btn" >
+                <button style="position: relative;top: 250px;right: 500px;display: flex;height: 30px;width: 200px;background-color:  rgb(131, 214, 131);;" >Hire Me</button><br>
+                <button style="position: relative;top: 250px;right: 500px;display: flex;height: 30px;width: 200px;background-color:  rgb(131, 214, 131);;">Learn More</button>
+            </div>
+        </div>
+        <div class="section4">
+            <div class="content">
+                <h1 style="font-size: 150px;color: grey;">QUALITY</h1>
+            </div>
+            <div class="content2">
+                <h1 style="font-size: 70px;color: rgb(131, 214, 131); ">EDUCATION & EXPERIENCE</h1>
+            </div>
+        </div>
+        <div class="section5">
+            <div class="content" style="margin-left: 100px;width: 1000px;">
+               <h1>My Education</h1> <br><br>
+                <ul>
+                <li><h1 style="font-size: 25px;">Master In CSE</h1> <br>
+
+                    <b>Cambridge University |</b> 2000 - 2050  <br>
+                    
+                    Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd sed ea lorem diam ea lorem eirmod duo sit ipsum stet lorem diam</li><br><br>
+                <li><h1>Master In CSE</h1><br>
+
+                      <b>Cambridge University | </b>  2000 - 2050  <br>
+                        
+                        Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd sed ea lorem diam ea lorem eirmod duo sit ipsum stet lorem diam</li> <br><br>
+                <li><h1>Master In CSE</h1><br>
+
+                           <b>Cambridge University |</b>  2000 - 2050  <br>
+                            
+                            Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd sed ea lorem diam ea lorem eirmod duo sit ipsum stet lorem diam</li><br><br>
+                </ul>
+            </div>
+            <div class="content2" style="margin-left: 100px;width: 1000px;">
+                <h1>My Experience</h1><br><br>
+                <ul>
+                    <li><h1>Web Designer</h1><br>
+
+                        <b>Soft Company |</b> 2000 - 2050 <br>
+                        
+                        Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd sed ea lorem diam ea lorem eirmod duo sit ipsum stet lorem diam</li><br><br>
+                    <li><h1>Web Designer</h1> <br>
+
+                          <b> Soft Company |</b>  2000 - 2050  <br>
+                            
+                            Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd sed ea lorem diam ea lorem eirmod duo sit ipsum stet lorem diam</li><br><br>
+                    <li> <h1>Web Designer</h1><br>
+
+                               <b>Soft Company |</b>  2000 - 2050  <br>
+                                
+                                Tempor eos dolore amet tempor dolor tempor. Dolore ea magna sit amet dolor eirmod. Eos ipsum est tempor dolor. Clita lorem kasd sed ea lorem diam ea lorem eirmod duo sit ipsum stet lorem diam</li><br><br>
+                </ul>
+            </div>
+        </div>
+        <div class="section6">
+            <div class="content1">
+                <h1 style="font-size: 200px;color: grey;">Skills</h1>
+            </div>
+            <div class="content2">
+                <h1 style="font-size: 100px;color: rgb(131, 214, 131);  ;">MY SKILLS</h1>
+            </div>
+        </div>
+        <div class="section7">
+            <div class="content1" style="margin-left: 200px;">
+                <div class="matter1">
+                <label for="html">HTML</label><br>
+                <meter id="html" value="8" min="0" max="10" >2 out of 10</meter>
+            </div>
+            <div class="matter2">
+                <h1>CSS</h1>
+                <p style="border: 1px solid;width: 400px;height: 20px;border-radius: 10px;"></p>
+            </div>
+            <div class="matter3">
+                <h1>PHP</h1>
+                <p style="border: 1px solid;width: 400px;height: 20px;border-radius: 10px;"></p>
+            </div>
+            </div>
+            <div class="content2" style="margin-left: 200px;">
+                <div class="matter1">
+                    <label for="Java Script">Java Script</label><br>
+                <meter id="html" value="8" min="0" max="10">2 out of 10</meter>
+                </div>
+                <div class="matter2">
+                    <h1>Agular JS</h1>
+                    <p style="border: 1px solid;width: 400px;height: 20px;border-radius: 10px;"></p>
+                </div>
+                <div class="matter3">
+                    <h1>Wordpress</h1>
+                    <p style="border: 1px solid;width: 400px;height: 20px;border-radius: 10px;"></p>
+                </div>
+            </div>
+        </div>
+        <div class="section8">
+            <div class="content1">
+                <h1 style="font-size: 150px;color: grey;">SERVICE</h1>
+            </div>
+            <div class="content2">
+                <h1 style="font-size: 85px;color:  rgb(131, 214, 131);">MY SERVICES</h1>
+            </div>
+        </div>
+        <div class="section9">
+          <div class="content1">
+            <div class="matter1" >
+                <img src="https://cdn-icons-png.flaticon.com/128/5081/5081440.png" alt="" style="width: 40px;height: 40px;">
+                <h1>Web Design</h1>
+                <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+            </div>
+            <div class="matter2">
+                <img src="https://cdn-icons-png.flaticon.com/128/1055/1055687.png" alt="" style="width: 40px;">
+                <h2 style="position: relative;bottom: 40px;left:50px;">Web Development</h2>
+                <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+            </div>
+            <div class="matter3">
+                <img src="https://cdn-icons-png.flaticon.com/128/226/226770.png" alt="" style="width: 40px;">
+                <h1>Apps Design</h1>
+                <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+            </div>
+          </div>
+          <div class="content2">
+            <div class="matter1">
+                <img src="https://cdn-icons-png.flaticon.com/128/2175/2175370.png" alt="" style="width: 40px;">
+                <h1>Apps Development</h1>
+                <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+            </div>
+            <div class="matter2">
+                <img src="https://cdn-icons-png.flaticon.com/128/16/16492.png" alt="" style="width: 40px;">
+                <h1>SEO</h1>
+                <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+            </div>
+            <div class="matter3">
+                <img src="https://cdn-icons-png.flaticon.com/128/2878/2878703.png" alt="" style="width: 40px;">
+                <h1>Content Creating</h1>
+                <p>Justo sit justo eos amet tempor amet clita amet ipsum eos elitr. Amet lorem lorem lorem est amet labore eirmod erat clita</p>
+            </div>
+          </div>
+        </div>
+        <div class="section10">
+            <div class="logo1">
+                <h1 style="font-size: 150px;color: grey;">GALLERY</h1>
+            </div>
+            <div class="logo2">
+                <h1 style="font-size: 90px;color:rgb(131, 214, 131); ;">MY PORTFOLIO`</h1>
+            </div>
+        </div>
+        <div class="section11">
+            <div class="matter1">
+                <button style="padding: 5px;width: 60px;border-radius: 10px;">All</button>
+                <button style="padding: 5px;width: 60px;border-radius: 10px;margin-left: 40px;">Design</button>
+                <button style="padding: 5px;width: 90px;border-radius: 10px;margin-left: 40px;">Development</button>
+                <button style="padding: 5px;width: 90px;border-radius: 10px;margin-left: 40px;">Marketing</button>
+            </div>
+            <div class="content1">
+            <div class="matter2">
+                <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bGFwdG9wfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="" width="400px">
+            </div>
+            <div class="matter3">
+                <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" width="400px">
+            </div>
+            <div class="matter4">
+                <img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bGFwdG9wfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="" width="400px">
+            </div>
+        </div>
+        <div class="content2">
+            <div class="matter1">
+                <img src="https://images.unsplash.com/photo-1602080858428-57174f9431cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" width="400px">
+            </div>
+            <div class="matter2">
+                <img src="https://images.unsplash.com/photo-1602080858428-57174f9431cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" width="400px">
+            </div>
+            <div class="matter3">
+                <img src="https://plus.unsplash.com/premium_photo-1681319553238-9860299dfb0f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" width="400px">
+            </div>
+        </div>
+        </div>
+        <div class="section12">
+            <div class="logo1">
+                <h1 style="font-size: 150px;color: grey;">REVIEW</h1>
+            </div>
+            <div class="logo2">
+                <h1 style="font-size: 90px;color:  rgb(131, 214, 131);">CLIENT SAY</h1>
+            </div>
+        </div>
+        <div class="section13">
+            <div class="logo1">
+                <img src="https://cdn-icons-png.flaticon.com/128/11530/11530578.png" alt="" width="50px">
+                <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint atque facilis illo dignissimos dolor, rerum in impedit adipisci molestias sapiente aspernatur ullam dolorem, repellendus velit incidunt provident fugiat fugit ipsam quidem tempore aperiam animi dolore recusandae ipsum. Dignissimos assumenda repudiandae dolore eius deleniti, velit, quam provident sit, adipisci modi odio.</p>
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGh1bWFufGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="" width="90px" style="height: 90px; border-radius: 50%;">
+                <p><b>Client Name</b></p>
+                <p>Proession</p>
+            </div>
+        </div>
+        <div class="section14">
+            <div class="logo1">
+                <h1 style="font-size: 150px;color: grey;">BLOG</h1>
+            </div>
+            <div class="logo2">
+                <h1 style="font-size: 90px;color:  rgb(131, 214, 131);">LATEST BLOG</h1>
+            </div>
+        </div>
+        <div class="section15">
+            
+            <div class="content" style="width: 300px;">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGJvb2tzJTIwbGFwdG9wJTIwa2lkc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" width="300px">
+                <p><b>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus, beatae!</b></p>
+                <button style="padding: 5px;width: 90px;border-radius: 10px;margin-top: 10px;">Read More</button>
+            </div>
+            <div class="content2"  style="width: 300px;">
+                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGJvb2tzJTIwbGFwdG9wJTIwa2lkc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt="" width="300px">
+                <p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, at.</b></p>
+                <button style="padding: 5px;width: 90px;border-radius: 10px;margin-top: 10px;">Read More</button>
+            </div>
+            <div class="content3"  style="width: 300px;">
+                <img src=" https://images.unsplash.com/photo-1501504905252-473c47e087f8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Ym9va3MlMjBsYXB0b3AlMjBraWRzfGVufDB8fDB8fHww&auto=format&fit=crop&w=900&q=60" alt="" width="300px">
+                <p><b>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, porro.</b></p>
+                <button style="padding: 5px;width: 90px;border-radius: 10px;margin-top: 10px;">Read More</button>
+            </div>
+        </div>
+        <div class="section16">
+            <div class="logo1">
+                <h1 style="font-size: 150px;color: grey;">CONTACT</h1>
+            </div>
+            <div class="logo2">
+                <h1 style="font-size: 90px;color:rgb(131, 214, 131) ;">CONTACT ME</h1>
+            </div>
+        </div>
+        <div class="section17">
+            <div class="content1">
+            <input type="text" placeholder="Harish" style="height: 30px;width: 180px;border-radius: 10px;">
+            <input type="text" placeholder="harishstambam" style="height: 30px;width: 180px;border-radius: 10px;">
+            </div>
+            <div class="content2">
+                <input type="text" placeholder="Subject" style="height: 30px;width: 350px;border-radius: 10px;margin-top: 30px;">
+            </div>
+            <div class="content3">
+                <input type="text" placeholder="Message" style="height: 80px;width: 350px;border-radius: 10px;margin-top: 20px;" ><br>
+                <button style="padding: 5px;width: 150px;border-radius: 10px;margin-top: 20px;">Send Message </button>
+            </div>
+        </div>
+        <div class="section18">
+            <div class="content1" style="text-align: center;margin-left: 500px;">
+            <div class="logo1" style="margin-left: 20px;margin-top: 20px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/5968/5968764.png" alt="" width="70px">
+            </div>
+            <div class="logo2" style="margin-left: 20px;margin-top: 20px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/3955/3955024.png" alt="" width="70px`">
+            </div>
+            <div class="logo3" style="margin-left: 20px;margin-top: 20px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/3536/3536505.png" alt="" width="70px">
+            </div>
+            <div class="logo4" style="margin-left: 20px;margin-top: 20px;">
+                <img src="https://cdn-icons-png.flaticon.com/128/3256/3256013.png" alt="" width="70px">
+            </div>
+        </div>
+        <div class="content2" style="display: flex;margin-left: 500px;margin-top: 20px;">
+            <p style="margin-left: 10px;">Privacy</p> |
+            <p style="margin-left: 10px;">Terms</p>   |
+            <p style="margin-left: 10px;">FAQ"S</p>   |
+            <p style="margin-left: 10px;">Help</p>
+        </div>
+        <div class="content3" style="margin-top: 30px;">
+            <p>@ <b>Domain Name</b>.All Rights Are Reserved.Designed By <b>HTML Codex</b> </p>
+        </div>
+        </div>
+    </section>
+    
+</body>
+</html>

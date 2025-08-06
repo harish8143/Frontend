@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Using JavaScript</title>
+   
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        h1{
+            text-align: center;
+        }
+        .card{
+            width: 300px;
+            height: 300px;
+            border: 1px solid;
+            border-radius: 10px;
+            box-shadow: 1px 2px 5px;
+            text-align: center;
+            margin-top: 30px;
+        }
+        .container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between; 
+            padding: 10px 15px; 
+            
+            
+        }
+        .image{
+            width: 230px;
+            height: 170px;
+        }
+    </style>
+
+</head>
+<body >
+    <h1>Clothing And Shirting</h1>
+    <div class="container">
+        <!-- <div class="card">
+            <img src="https://img.freepik.com/free-photo/full-shot-adult-with-equipment-riding-motorcycle_23-2150781590.jpg?size=626&ext=jpg&ga=GA1.1.467010548.1698761708&semt=sph" alt="" class="image">
+            <h2>Card Title</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+            <a href="">Activate Link</a>
+        </div> -->
+    </div>
+    <script>
+        let rootElement=document.querySelector(".container")
+        fetch('http://localhost:8080/Questions/allQuestions')
+        .then(Response => Response.json())
+        .then(Data => {
+            let data1="";
+            Data.map((Questions1) =>{
+                data1 += `<div class="card">
+            <p>${Questions1.questionTitle}Card Title</p>
+            <p>INR:${Questions1.rightAnswer}</p>
+            
+        </div> `
+        rootElement.innerHTML = data1
+
+            })
+
+        })
+    </script>
+</body>
+</html>

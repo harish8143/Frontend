@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Navbar</title>
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+                text-align: center;
+            }
+            .navbar{
+              display: flex;
+              justify-content: space-between;
+              background-color: burlywood;
+              align-items: center;
+            }
+            .navbar ul{
+                display: flex;
+            }
+            .navbar .links ul li{
+                list-style-type: none;
+                margin-right: 100px;
+            }
+            .navbar .links  ul li a{
+                text-decoration: none;
+               width: 100px;
+               padding: 5px;
+               display: block;
+                color: black;
+              
+            }
+            .navbar .links  ul li a:hover{
+                background-color: white;
+            }
+            .navbar .btn button{
+                background-color: aqua;
+                color: red;
+                width: 50px;
+            }
+            .navbar .btn button:hover{
+                background-color: yellow;
+                transition: 1s;
+            }
+
+           
+        </style>
+    </head>
+    <body>
+        <div class="navbar">
+        <div class="logo">
+            <img src="../Images/teks.jpg" alt="" width="70px">
+        </div>
+        <div class="links">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Product</a></li>
+                <li><a href="">Services</a></li>
+                <li><a href="">Contact Us</a></li>
+            </ul>
+        </div>
+        <div class="btn">
+            <button>login</button>
+            <button>Signup</button>
+        </div>
+    </div>
+    </body>
+</html>

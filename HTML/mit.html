@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        .main{
+            background-color: rgb(241, 227, 229);
+            height: 500px;
+            width: 800px;
+            border: 2px solid;
+            border-color: rgb(151, 147, 147);
+            margin-left: 100px;
+            margin-top: 100px;
+            justify-content: space-between;
+            display: flex;
+        }
+        .main .first i{
+            font-size: 30px;
+            position: relative;
+            margin-top: 20px;
+            margin-left: 40px;
+        }
+        @media (min-width:550px) and (max-width:880px){
+            .main{
+                display: flex;
+                flex-direction: column-reverse;
+                height: 100%;
+                text-align: center;
+                align-items: center;
+            }
+            .main .two{
+                width: 100vw;
+                
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="one">
+            <div class="first" style="display: flex;">
+                <i class="fa-regular fa-circle"></i>
+                <div class="first1" style="margin-top: 14px;">
+                    <p>BASE</p>
+                    <p>APPAREL</p>
+                </div>
+            </div>
+            <div class="second" style="margin-top: 30px;margin-left: 40px;">
+                <h1 style="color:coral; font-size: 45px;">WE' RE</h1>
+                <h1 style="font-size: 50px;">COMING</h1>
+                <h1 style="font-size: 50px;">SOON</h1>
+                <p style="margin: 10px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cum, autem! Possimus eveniet doloribus dolorum explicabo.</p>
+                <div class="three" style="margin: 2px; padding: 5px; margin-top: 50px;">
+                    <div class="second1" style=" padding: 5px; width: 250px; height: 30px; background-color: aliceblue; border-radius: 20%;">
+                        <input type="search" placeholder="Email Address" style="width: 180px; border: none; height: 20px; background-color: aliceblue; border-radius: 40%;">
+                     </div>
+                     <div class="second2" style="background-color: rgb(218, 171, 235); width: 55px; height: 30px; border-radius: 45%; text-align: center; margin-left: 200px; margin-top: -30px;">
+                         <i class="fa-solid fa-greater-than" style="width: 55px; height: 30px; border-radius: 45%;margin-top: 6px;"></i>
+                     </div>
+                </div>
+            </div>
+        </div>
+        <div class="two">
+            <img src="../Images/Asshupic.jpeg" alt="" width="400px" height="490px" style="margin-top: 2px; margin-right: 2px;">
+        </div>
+    </div>
+</body>
+</html>

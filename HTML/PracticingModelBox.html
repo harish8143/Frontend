@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0%;
+            padding: 0%;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: aqua;
+        }
+       
+        .form-div{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            border: 1px solid;
+            border-radius: 10px; 
+        }
+        .form{
+            display: flex;
+            flex-direction: column;   
+            gap: 5px; 
+        }
+        .form input{
+            width: 200px;
+            padding: 8px 6px;
+        }
+        .btn{
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        .popUp{
+            position: absolute;
+            top: 280px;
+            left: 500px;
+            border: 1px solid ;
+            text-align: center;
+            border-radius: 10px;
+            transform: scale(0.1);  
+            visibility: hidden;
+            background-color: #dfb1b1;
+            padding: 10px 5px;
+        }
+        .open-popup{
+            visibility: visible;
+            transform: scale(1);
+            transition: 1s;
+        }
+        .popUp .img{
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            margin-top: -80px;
+        }
+        .popUp .submitBtn{
+            width: 100%;
+            padding: 5px;
+        }
+       
+
+
+    </style>
+</head>
+<body>
+    <div class="conatiner">
+        <div class="form-div">
+            <h1>Registration form</h1>
+            <form action="" class="form">
+                <label for="name">Enter your Name :</label>
+                <input type="text" id="name">
+                <label for="">Enter Your Email Id :</label>
+                <input type="email" id="email">
+                <label for="">Enter Your Password :</label>
+                <input type="password" id="password">
+                <label for="cp">Confirm Your Password :</label>
+                <input type="cp" id="cp">
+                <input type="button" value="Submit" id="btn" onclick="submitBtn()">
+            </form>
+        </div>
+        <div class="popUp" >
+            <img src="../Images/download.png" alt="" class="img">
+            <h2>Your respose was Sucessfully Submitted</h2>
+            <button class="submitBtn" onclick="okBtn()">Ok</button >
+        </div>
+        
+    </div>
+    <script>
+        let popUpBox=document.querySelector(".popUp")
+        let formDiv=document.querySelector(".form-div")
+        function submitBtn(){
+            popUpBox.classList.add("open-popup")
+            formDiv.style.display="none"
+        }
+
+        function okBtn(){
+            popUpBox.style.display="none"
+        }
+
+    </script>
+    
+</body>
+</html>

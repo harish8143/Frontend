@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script</title>
+    <style>
+        /* .teks{
+            color: red;
+            background-color: black;
+            padding: 10px;
+            font-size: 53px;
+        } */
+        .teks{
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            box-shadow: 4px 3px 4px grey;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <img src="https://images.unsplash.com/photo-1696986681436-f5ee12981bc9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxM3x8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=700&q=60" alt=""><br>
+        <button  id="add" >Add Styles</button>
+        <button id="remove" >Remove Styles</button>
+
+    </div>
+    <script>
+        // let mainElement=document.getElementById("main")
+        // let h1Element=document.createElement("h1");
+        // h1Element.innerText="Teks Academy";
+        // h1Element.classList.add("teks")
+        // mainElement.appendChild(h1Element)
+        // console.log(h1Element)
+        // let mainElement=document.getElementById("main")
+        // let myImage=document.createElement("img");
+        // myImage.setAttribute("src","https://images.unsplash.com/photo-1696986681436-f5ee12981bc9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxlZGl0b3JpYWwtZmVlZHwxM3x8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=700&q=60")
+        // mainElement.appendChild(myImage)
+        // myImage.classList.add("teks")
+        // console.log(myImage)
+        
+        let myImage=document.getElementsByTagName("img")
+        let addBtn=document.getElementById("add")
+        let removeBtn=document.getElementById("remove")
+
+       onAdd.onClick=function(){
+        myImage.classList.add("teks")
+        
+       }
+
+        
+    </script>
+    
+</body>
+</html>

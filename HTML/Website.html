@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Practice Containers</title>
+        <style>
+            *{
+                padding: 0;
+                margin: 0;
+            }
+            .main .header{
+                background-color: aqua;
+                color: blueviolet;
+                text-align: center;
+            }
+            .main .navbar{
+                display: flex;
+                background-color: violet;
+                justify-content: space-between;
+                height: 70px;
+                text-align: center;
+            }
+            .main .navbar .logo img{
+                 width: 150px;
+                 padding: 5px;
+                 margin-top: 5px;
+            }
+            .main .navbar .links ul{
+                display: flex;
+            }
+            .main .navbar .links ul li {
+                padding: 10px;
+                margin-right: 60px;  
+                list-style: none;
+                margin-top: 10px;
+            }
+            .main .navbar .links ul li a{
+                text-decoration: none;
+            }
+            .main .navbar .btn {
+                margin-top: 20px;
+                margin-right: 10px;
+                padding: 5px;
+                display: flex;
+                margin-right: 20px;
+            }
+            .main .btn .btn1 a{
+                text-decoration: none;
+            }
+            .main .navbar .btn .btn1 button{
+                color: rgb(115, 34, 165);
+                padding: 5px;
+                margin-right: 20px;
+                width: 100px;
+            }
+            .main .navbar .btn .btn2 button{
+                color: rgb(115, 34, 165);
+                padding: 5px;
+                margin-right: 20px;
+                width: 100px;
+            }
+            .main .navbar .links ul li a:hover{
+                background-color: rgb(65, 93, 219);
+                display: block;
+            }
+            .main .navbar .btn button:hover{
+                background-color: rgb(15, 168, 76);
+                transition: 1s;
+            }
+            .main .sidebar{
+                background-color: teal;
+                width: 15%;
+            }
+            .section1 {
+                display: flex;
+                justify-content: space-between;
+                background-color: sienna;
+            }
+            .section1 .title1{
+                border: 2px solid;
+                text-align: center;
+                box-shadow: 5px 2px;
+            }
+            .section1 .title2{
+                border: 2px solid;
+                text-align: center;
+                box-shadow: 5px 2px 1px rgba(197, 62, 62, 0.425);
+            }
+            .section1 .title3{
+                border: 2px solid;
+                text-align: center;
+                box-shadow: 8px 2px 2px grey;
+            }
+            .section1 .title1 img{
+                width: 300px;
+            }
+            .section1 .title2 img{
+                width: 300px;
+            }
+            .section1 .title3 img{
+                width: 300px;
+            }
+            .section1 .asidebar{
+                width: 15%;
+                background-color: rgb(94, 105, 224);
+            }
+            .section1 .title1 button:hover{
+                background-color: steelblue;
+                transition: 1s;
+            }
+            .section1 .title2 button:hover{
+                background-color: rgb(105, 190, 101);
+                transition: 1s;
+            }
+            .section1 .title3 button:hover{
+                background-color: slateblue;
+                transition: 1s;
+            }
+            .main .footer{
+                background-color: slateblue;
+                height: 500px;
+            }
+            .main .footer .call button:hover{
+                color: brown;
+                transition: 1s;
+
+            }
+        </style>
+    </head>
+    <body>
+        <div class="main">
+            <div class="header">
+                <h1>This Website is about to Practicing Selectors and Containers</h1>
+            </div>
+            <div class="navbar">
+                <div class="logo">
+                    <img src="../Images/teks11.png" alt="" >
+                </div>
+                <div class="links">
+                    <ul>
+                        <li><a href="">Home</a></li>
+                        <li><a href="imgpractice.html">Products</a></li>
+                        <li><a href="">Services</a></li>
+                        <li><a href="">About</a></li>
+                        <li><a href="table1.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="btn">
+                    <div class="btn1">
+                    <button><a href="loginpage.html">login</a></button>
+                </div>
+                  <div class="btn2">
+                    <button>SignUp</button>
+                </div>
+                </div>
+            </div>
+            <div class="section1">
+            <div class="sidebar">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel tenetur quam blanditiis quibusdam atque quis itaque dolorem, earum aliquid, tempore corrupti accusamus nihil iusto? Eos magni quod, architecto ea sapiente quae repellendus ipsam nam porro nulla. Dicta possimus enim id? Inventore, quam cumque. Hic, placeat! Quidem, aliquid cumque mollitia sint blanditiis reiciendis velit. Fugit sequi beatae neque, voluptate delectus dolores aperiam porro atque quae quasi minima recusandae maiores ea natus harum vel, architecto doloremque quisquam soluta cumque aliquam voluptatibus. Dolorem beatae minima esse, sunt facilis, tempore nam quasi quo ipsa voluptatem quas ipsum quibusdam culpa ea dolor modi reiciendis perferendis?</p>
+            </div>
+                <div class="title1">
+                <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fHdhdGNoZXN8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=900&q=60" alt=""><br><br><br><br>
+                <h3 style="color: wheat;">Watches</h3>
+                <p>This is a watch made in 200BC</p><br><br>
+                <button style="padding: 2px;">Click here</button>
+            </div>
+            <div class="title2">
+                <img src="https://images.unsplash.com/photo-1583119912267-cc97c911e416?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8cGFpbnRpbmd8ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&w=900&q=60" alt=""><br><br><br><br>
+                <h3 style="color: wheat;">Picaso Painting</h3>
+                <p>This is painting drawn in 19th Century</p><br><br>
+                <button style="padding: 2px;">Click Here</button>
+            </div>
+            <div class="title3">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2Fyc3xlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&w=900&q=60" alt=""><br><br><br><br>
+                <h3 style="color: wheat;">Porsche</h3>
+                <p>This is a car driven by Virat Kohli</p><br><br>
+                <button style="padding: 2px;">Click Here</button>
+            </div>
+            <div class="asidebar">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consectetur quasi laborum illum deserunt fugit est, vero iste eum a, accusamus perspiciatis nobis sint, reiciendis iure delectus voluptas eveniet quia ut nemo. Dolorem eius nam veritatis modi asperiores eum, ex ullam, quo libero dicta dolore, ipsam tempore ducimus repudiandae. Molestias reprehenderit, temporibus amet aut, repellat consectetur eligendi vitae exercitationem laboriosam assumenda ullam, et rerum officia perferendis nam eos earum quaerat perspiciatis officiis. Ea iure quisquam accusantium officia, numquam, ab quas laudantium ipsam repellendus quod commodi architecto laboriosam cupiditate iste, illum laborum harum voluptatum repellat vel voluptates! Dolore sunt velit eius aspernatur?</p>
+            </div>
+            
+        </div>
+        <div class="footer">
+            <div class="map"  style="text-align: center;  ">
+                <h1 >To get a call from us fill the below details</h1>
+         </div>
+            <div class="call" style="padding: 10px; background-color: rgba(132, 199, 7, 0.784); text-align: center;" >
+                <input type="text" placeholder="Enter Your Name"><br><br>
+                <input type="Email" placeholder="Enter your Email"><br><br>
+                <input type="number" placeholder=" phoneNumber"><br><br>
+                <input type="Location" placeholder="Location"><br><br>
+                <input type="checkbox" <p> By continuing and signing in, you agree to Kapilguru <br>
+                    Terms & Conditions and Privacy Policy.</p><br>
+                <button style="padding: 5px;">Submit</button>
+            </div>
+            <p style="font-size: 30px;text-align: center;">Thanks For choosing us</p><br><br>
+            <img src="../Images/teks11.png" alt="" style="margin-left: 600px; width: 300px;">
+        </div>
+
+            
+        </div>
+        </div>
+    </body>
+</html>

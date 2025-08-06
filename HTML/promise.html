@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>promise in Javascript</title>
+</head>
+<body>
+    <button id="btn">sumbit</button>
+    <script>
+        function fetchDataFromApi(){
+            return new Promise((resolve,reject)=>{
+                let data="Harish"
+                if(data){
+                    resolve(data)
+                }
+                else{
+                    reject("Data not found")
+                }
+            });
+        }
+        fetchDataFromApi()
+        .then(
+            output=>{
+                console.log("sucess",output)
+            }
+        )
+        .catch(
+            error=>{
+            console.error(error)
+        })
+    </script>
+    
+</body>
+</html>

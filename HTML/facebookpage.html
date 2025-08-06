@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+         <title>loginpage</title>
+         <link rel="stylesheet" href="../CSS/facebookcsspractice.css">
+         <style>
+           
+            .myForm{
+                margin-left: 400px;
+                background-color: wheat;
+                border: none;
+                border-radius: 10px;
+                width: 400px;
+                margin-left: 500px;
+            }
+            .gender{
+                display: flex;
+                justify-content: space-around;
+            }
+            .db{
+                display: flex;
+                justify-content: space-between;
+            }
+            .main .second a{
+                text-decoration: none;
+            }
+         </style>
+    </head>
+    <body>
+        <div class="main">
+        <h1 >facebook</h1>
+        <form action="Thanks.html" class="myForm">
+            
+            <p class="First"><b>Create a  new account</b></p>
+            <P>it's quick and easy.</P>
+            <label for=""></label>
+            <input type="text" placeholder="First Name" style="border-radius: 5px;">
+            <label for=""></label>
+            <input type="text" placeholder="Surname" style="border-radius: 5px;"><br><br>
+            <label for=""></label>
+            <input type="number or password" placeholder="Number or Email" style="width: 320px;border-radius: 5px;"><br><br>
+            <label for=""></label>
+            <input type="password" placeholder="Newpassword" style="border-radius: 5px;width: 320px;"><br><br>
+            <p>Date of birth?</p>
+            <div class="db">
+            <div class="date" style="border: 1px solid; width: 70px;">
+                <input type="number" placeholder="date">
+            </div>
+            <div class="month" style="border: 1px solid ;width: fit-content">
+                <input type="text" placeholder="month">
+            </div>
+            <div class="year" style="border: 1px solid; width: fit-content">
+                <input type="number" placeholder="year">
+            </div>
+        </div>
+            <p>Gender?</p>
+            <div class="gender">           
+            <div class="male" style="border: 2px solid; border-radius:5px; width: 100px;">
+            <label for="">Male</label>
+            <input type="radio" value="Male" >
+        </div>
+        <div class="female" style="border: 2px solid;border-radius: 5px; width: 100px;">
+            <label for="">Female</label>
+            <input type="radio" value="Female">
+        </div>
+        <div class="custom" style="border: 2px solid;border-radius: 5px; width: 100px;">
+            <label for="">custom</label>
+            <input type="radio" value="custom"> 
+            </div>
+        </div>
+        <p>People who use our service may have uploaded your contact information to Facebook. Learn more. <br>
+
+            By clicking Sign Up, you agree to our Terms, Privacy Policy and Cookies Policy. You may receive SMS notifications from us and can opt out at any time</p>
+            <button style="border-radius: 5px;padding: 5px;width: 200px;">SignUp</button><br><br>
+            <p class="second"><a href="">Already have an account?</a ></p>
+        </form>
+    </div>
+    </body>
+</html>
